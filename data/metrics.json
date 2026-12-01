@@ -1,27 +1,27 @@
 {
   "target_type": "ecosystem",
   "target_identifier": "Global Public GitHub",
-  "scan_timestamp": "2026-11-30T06:34:08.544048+00:00",
+  "scan_timestamp": "2026-12-01T14:40:11.337467+00:00",
   "total_repos_scanned": 80,
-  "ai_assisted_repos_count": 54,
+  "ai_assisted_repos_count": 55,
   "agent_repos_count": 72,
-  "ai_adoption_rate": 67.5,
+  "ai_adoption_rate": 68.8,
   "ecosystem_counts": {
-    "Claude Code": 134065,
-    "Cursor Rules": 772,
-    "Aider": 605,
-    "Cline / Roo Code": 1100,
-    "GitHub Copilot": 5196,
-    "Autonomous AI Agents": 51150,
-    "Model Context Protocol (MCP)": 49334,
-    "LangGraph Workflows": 20146,
-    "CrewAI Teams": 2885,
-    "AutoGen": 915,
-    "ElizaOS": 196
+    "Claude Code": 135518,
+    "Cursor Rules": 783,
+    "Aider": 606,
+    "Cline / Roo Code": 1106,
+    "GitHub Copilot": 5212,
+    "Autonomous AI Agents": 51663,
+    "Model Context Protocol (MCP)": 49959,
+    "LangGraph Workflows": 20315,
+    "CrewAI Teams": 2899,
+    "AutoGen": 919,
+    "ElizaOS": 199
   },
   "tool_counts": {
+    "Claude Code": 41,
     "Cursor": 7,
-    "Claude Code": 38,
     "GitHub Copilot": 15,
     "v0 / Bolt / Lovable": 22,
     "Cline / Roo Code": 3,
@@ -51,8 +51,8 @@
       "html_url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "default_branch": "main",
-      "stars": 483711,
-      "forks": 117329,
+      "stars": 485638,
+      "forks": 117698,
       "primary_language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -77,23 +77,9 @@
         "typescript"
       ],
       "created_at": "2026-04-14T00:51:32Z",
-      "pushed_at": "2026-11-30T06:29:26Z",
+      "pushed_at": "2026-12-01T14:36:04Z",
       "is_ai_powered": true,
-      "detected_tools": [
-        {
-          "tool_name": "Cursor",
-          "category": "coding_assistant",
-          "confidence": 0.98,
-          "evidence": [
-            {
-              "type": "commit",
-              "match": "fix(doctor): omit package-runner cache shims from installations (#15059)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
-            }
-          ]
-        }
-      ],
+      "detected_tools": [],
       "agent_detection": {
         "is_agent_project": true,
         "confidence": 0.95,
@@ -115,12 +101,6 @@
           {
             "type": "config",
             "match": "tests/boundary/mcp/absoluteLocalPathSchema.test.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "tests/boundary/mcp/absoluteLocalPathTools.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -193,6 +173,12 @@
           {
             "type": "config",
             "match": "tests/boundary/mcp/advertisedPatternsVMode.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/agentFirstContact.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -295,6 +281,12 @@
           {
             "type": "config",
             "match": "tests/boundary/mcp/androidSparseImageMcp.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/androidSuperImageMcp.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -930,6 +922,12 @@
           },
           {
             "type": "config",
+            "match": "tests/boundary/mcp/evidenceInputResolutionCatalog.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "tests/boundary/mcp/evidenceLinkInspectionMcp.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -948,6 +946,12 @@
           },
           {
             "type": "config",
+            "match": "tests/boundary/mcp/evidenceSecretScan.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "tests/boundary/mcp/evmInterfaceMcp.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -961,6 +965,18 @@
           {
             "type": "config",
             "match": "tests/boundary/mcp/exclusiveBoundIssuesMcp.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/extractArtifactDestinationMcp.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/failureBudgetMcp.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -1441,6 +1457,12 @@
           {
             "type": "config",
             "match": "tests/boundary/mcp/lateAbortApplicationEvidenceMcp.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/lifecycleModel.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -2022,6 +2044,12 @@
           },
           {
             "type": "config",
+            "match": "tests/boundary/mcp/retryableReplayContract.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "tests/boundary/mcp/reverseDebuggerMcpHarnessLifecycle.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -2095,6 +2123,12 @@
           {
             "type": "config",
             "match": "tests/boundary/mcp/selectedSnapshotCleanupMcp.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/servedSchemaParity.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -2257,6 +2291,12 @@
           {
             "type": "config",
             "match": "tests/boundary/mcp/toolFamiliesMcp.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/toolFamilyMetaMcp.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -2505,10 +2545,16 @@
             "match": "tests/support/mcp/streamableHttpProcess.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/support/mcp/toolResult.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:32:52.019671+00:00"
+      "scan_timestamp": "2026-12-01T14:37:20.592123+00:00"
     },
     {
       "name": "ECC",
@@ -2516,8 +2562,8 @@
       "html_url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "default_branch": "main",
-      "stars": 313144,
-      "forks": 45980,
+      "stars": 314183,
+      "forks": 46105,
       "primary_language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -3333,7 +3379,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:32:53.283802+00:00"
+      "scan_timestamp": "2026-12-01T14:37:23.358143+00:00"
     },
     {
       "name": "hermes-agent",
@@ -3341,8 +3387,8 @@
       "html_url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "default_branch": "main",
-      "stars": 267079,
-      "forks": 60709,
+      "stars": 267446,
+      "forks": 60846,
       "primary_language": "Python",
       "topics": [
         "ai",
@@ -3360,7 +3406,7 @@
         "openai"
       ],
       "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2026-11-30T05:46:05Z",
+      "pushed_at": "2026-12-01T14:36:32Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -4260,6 +4306,900 @@
           },
           {
             "type": "config",
+            "match": "tests/tools/mcp/__init__.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_explicit_mcp_schema_reload.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_app_gate.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_auth_park_discovery_nudge.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_bridge_single_failure.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_cancelled_error_propagation.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_capability_gating.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_child_filter_supervisor.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_cimd.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_circuit_breaker.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_client_cert.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_config_change_rebind.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_config_whitespace_warning.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_connect_secret_scope.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_dashboard_oauth.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_device_flow.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_dynamic_discovery.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_elicitation.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_elicitation_callbacks.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_elicitation_form.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_empty_error_message.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_enabled_reader.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_events.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_failure_classification.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_google_offline_access.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_http_body_cap.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_http_parallel_calls.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_http_parallel_recovery.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_http_proxy.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_identity_header.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_image_content.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_initial_connect_shutdown.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_injection_scan.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_interpolated_validation.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_invalid_url.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_large_sse_event.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_lazy_start.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_list_pagination.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_liveness.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_loop_profile_override.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_metadata_unicode_tags.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_multiplex_connection_keys.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_node_abi.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_npx_cached_bin.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_bidirectional.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_callback_latch.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_callback_preconnect.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_callback_shutdown.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_cold_load_expiry.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_discovery_requests.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_import.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_integration.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_issuer_binding.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_issuer_origin.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_manager.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_metadata.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_missing_iss.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_stdin_console.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_oauth_user_agent.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_park_log_dedupe.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_parked_probe_no_browser.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_parked_probe_skips_disabled.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_parked_self_probe.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_poll_loop_oom_integration.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_preflight_content_type.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_probe.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_protocol_negotiation.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_rapid_drop_budget.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_reconcile_with_config.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_reconnect_log_hygiene.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_reconnect_retry_reset.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_reconnect_signal.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_register_wakes_stale.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_resource_content.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_restart_on_new_inputs.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_result_size_limit.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_schema_cache.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_schema_cache_ttl.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_sdk_probe_race.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_server_log_notifications.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_server_reconnecting_predicate.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_session_scope.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_shared_connection_resolved_identity.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_single_instance_park.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_sse_fallback.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_sse_transport.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_stability.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_startup_summary_names_failures.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_stderr_lifecycle.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_stdio_children_dead.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_stdio_dead_reconnect.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_stdio_encoding_handler.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_stdio_env_unset_ref.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_stdio_fastfail_reconnect.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_stdio_init_timeout.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_streamable_http_arity.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_structured_content.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_timeout_resolution.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_tool.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_tool_401_handling.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_tool_client_info.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_tool_costs.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_tool_errors.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_tool_issue_948.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_tool_metadata_invisible_unicode.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_tool_progress.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_tool_secret_source_env.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_tool_session_expired.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_transport_group_reconnect.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_trust_approval_scope.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_trust_gate_rediscovery.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_trust_gating.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_trust_missing_record.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_trust_yolo.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_url_error_redaction.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_utility_capability_gating.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_mcp_windows_orphan_fix.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_osv_check.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/tools/mcp/test_safe_worker_mcp.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/__init__.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/client.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/common.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/config.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/content.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/costs.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/dashboard_oauth.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/discovery.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/elicitation_form.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/errors.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/events.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/handlers.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/health.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/lifecycle.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/liveness.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/loop.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/node_abi.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/oauth.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/oauth_device.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/oauth_manager.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/oauth_provider.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/osv_check.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/registration.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/sampling.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/schema.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/schema_cache.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/scope.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/server_run.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tools/mcp/transport.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "website/docs/user-guide/skills/optional/mcp/mcp-fastmcp.md",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -4314,7 +5254,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:32:55.560428+00:00"
+      "scan_timestamp": "2026-12-01T14:37:29.442209+00:00"
     },
     {
       "name": "n8n",
@@ -4322,8 +5262,8 @@
       "html_url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "default_branch": "master",
-      "stars": 212518,
-      "forks": 61704,
+      "stars": 212724,
+      "forks": 61718,
       "primary_language": "TypeScript",
       "topics": [
         "ai",
@@ -4348,7 +5288,7 @@
         "workflow-automation"
       ],
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2026-11-30T06:22:40Z",
+      "pushed_at": "2026-12-01T14:37:15Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -4736,37 +5676,25 @@
             },
             {
               "type": "commit",
-              "match": "feat: Add AI and fixed value modes to custom MCP tool inputs (#45648)",
+              "match": "fix(editor): Check the maximum timeout on every workflow settings save (#45902)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "fix(core): Store evaluation outputs per test case when Set Outputs uses the defa",
+              "match": "fix(editor): Keep anchored placements in place and pan to new nodes (#45744)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "feat: Use the agent builder add modal with Create for custom MCP (#45643)",
+              "match": "feat(core): Delete the stored content of knowledge collection files on a project",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "feat: Show custom MCP servers as an Assistant artifact tab (#45626)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "feat: Add tool modal with inputs and outputs for custom MCP servers (#45635)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "feat: Show built-in n8n MCP banner and dependency pill on custom MCP (#45622)",
+              "match": "feat(core): Delete the stored content of knowledge collection files on a collect",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
@@ -7341,7 +8269,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:34.694078+00:00"
+      "scan_timestamp": "2026-12-01T14:38:52.805975+00:00"
     },
     {
       "name": "ponytail",
@@ -7349,8 +8277,8 @@
       "html_url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "default_branch": "main",
-      "stars": 201649,
-      "forks": 11500,
+      "stars": 202678,
+      "forks": 11590,
       "primary_language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -7486,7 +8414,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:32:56.258405+00:00"
+      "scan_timestamp": "2026-12-01T14:37:30.982531+00:00"
     },
     {
       "name": "markitdown",
@@ -7494,8 +8422,8 @@
       "html_url": "https://github.com/microsoft/markitdown",
       "description": "Python tool for converting files and office documents to Markdown.",
       "default_branch": "main",
-      "stars": 199037,
-      "forks": 15123,
+      "stars": 199259,
+      "forks": 15148,
       "primary_language": "Python",
       "topics": [
         "autogen",
@@ -7528,7 +8456,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:59.078923+00:00"
+      "scan_timestamp": "2026-12-01T14:39:51.633658+00:00"
     },
     {
       "name": "cc-switch",
@@ -7536,8 +8464,8 @@
       "html_url": "https://github.com/farion1231/cc-switch",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "default_branch": "main",
-      "stars": 158079,
-      "forks": 10329,
+      "stars": 158468,
+      "forks": 10352,
       "primary_language": "Rust",
       "topics": [
         "ai-tools",
@@ -7561,7 +8489,7 @@
         "wsl-support"
       ],
       "created_at": "2025-08-04T14:16:16Z",
-      "pushed_at": "2026-11-30T05:02:12Z",
+      "pushed_at": "2026-12-01T12:25:20Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -7929,7 +8857,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:32:56.906255+00:00"
+      "scan_timestamp": "2026-12-01T14:37:32.178574+00:00"
     },
     {
       "name": "ui-ux-pro-max-skill",
@@ -7937,8 +8865,8 @@
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "default_branch": "main",
-      "stars": 156046,
-      "forks": 16449,
+      "stars": 156782,
+      "forks": 16537,
       "primary_language": "Python",
       "topics": [
         "ai-skills",
@@ -7962,7 +8890,7 @@
         "windsurf-ai"
       ],
       "created_at": "2025-11-30T11:36:31Z",
-      "pushed_at": "2026-11-28T22:04:38Z",
+      "pushed_at": "2026-12-01T13:09:24Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -9968,7 +10896,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:32:57.794975+00:00"
+      "scan_timestamp": "2026-12-01T14:37:33.511603+00:00"
     },
     {
       "name": "graphify",
@@ -9976,8 +10904,8 @@
       "html_url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "default_branch": "v8",
-      "stars": 155099,
-      "forks": 14939,
+      "stars": 155731,
+      "forks": 14985,
       "primary_language": "Python",
       "topics": [
         "ai-agents",
@@ -10002,7 +10930,7 @@
         "tree-sitter"
       ],
       "created_at": "2026-04-03T15:49:07Z",
-      "pushed_at": "2026-11-28T20:36:44Z",
+      "pushed_at": "2026-11-30T16:56:24Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -10012,43 +10940,13 @@
           "evidence": [
             {
               "type": "commit",
-              "match": "chore(release): 0.9.123 — schema 59, 30 community PRs",
+              "match": "chore(release): 0.9.124 — schema 60, 28 community PRs",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "fix(bash): a run of \"$(dirname \"$0\")/x.sh\" is x.sh in the script's own folder (#",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(bash): resolve the script-dir idiom written inline in source (#5562)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(bash): keep the literal suffix after the script-dir idiom's pwd) (#5560)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(bash): read the call after a keyword parsed as a command name (#5572)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(bash): a $(fn) in an argument or a test is a call (#5561)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(bash): a nested function's defines edge comes from its file (#5573)",
+              "match": "chore(schema): document bash/GHA/python/symlink extraction changes under schema ",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
@@ -10086,7 +10984,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:32:58.566775+00:00"
+      "scan_timestamp": "2026-12-01T14:37:34.538989+00:00"
     },
     {
       "name": "spec-kit",
@@ -10094,8 +10992,8 @@
       "html_url": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "default_branch": "main",
-      "stars": 152986,
-      "forks": 13742,
+      "stars": 153269,
+      "forks": 13765,
       "primary_language": "Python",
       "topics": [
         "ai",
@@ -10107,7 +11005,7 @@
         "spec-driven"
       ],
       "created_at": "2025-08-21T22:54:31Z",
-      "pushed_at": "2026-11-26T21:54:22Z",
+      "pushed_at": "2026-11-30T23:19:46Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -10117,31 +11015,7 @@
           "evidence": [
             {
               "type": "commit",
-              "match": "fix(presets): split replace-section lines only at Markdown line endings (#5572)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: \\bClaude Code\\b"
-            },
-            {
-              "type": "commit",
-              "match": "fix(init): keep other installed integrations on re-init (#5536)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: \\bClaude Code\\b"
-            },
-            {
-              "type": "commit",
-              "match": "fix(presets): detect command frontmatter after a UTF-8 BOM (#5568)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: \\bClaude Code\\b"
-            },
-            {
-              "type": "commit",
-              "match": "fix(extensions): keep TOML command prompts identical to the body (#5570)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: \\bClaude Code\\b"
-            },
-            {
-              "type": "commit",
-              "match": "fix(extensions): parse command frontmatter after a UTF-8 BOM (#5562)",
+              "match": "fix(artifacts): read artifact descriptions after a UTF-8 BOM (#5577)",
               "confidence": 0.98,
               "details": "Matched commit signature: \\bClaude Code\\b"
             }
@@ -10154,13 +11028,37 @@
           "evidence": [
             {
               "type": "commit",
-              "match": "Update Spec Status extension to v0.4.1 (#5576)",
+              "match": "feat(docs): generate community workflow step directory (#5648)",
               "confidence": 0.95,
               "details": "Matched commit signature: Co-authored-by:\\s*Copilot"
             },
             {
               "type": "commit",
-              "match": "Update SpecKit Grill Me extension to v1.0.3 (#5565)",
+              "match": "feat(docs): generate community workflow directory (#5645)",
+              "confidence": 0.95,
+              "details": "Matched commit signature: Co-authored-by:\\s*Copilot"
+            },
+            {
+              "type": "commit",
+              "match": "feat(docs): host searchable community bundle directory (#5644)",
+              "confidence": 0.95,
+              "details": "Matched commit signature: Co-authored-by:\\s*Copilot"
+            },
+            {
+              "type": "commit",
+              "match": "Update Project Statistics Governance preset to v0.1.5 (#5640)",
+              "confidence": 0.95,
+              "details": "Matched commit signature: Co-authored-by:\\s*Copilot"
+            },
+            {
+              "type": "commit",
+              "match": "Add Spec Kit lifecycle for Jira bundle to community catalog (#5540)",
+              "confidence": 0.95,
+              "details": "Matched commit signature: Co-authored-by:\\s*Copilot"
+            },
+            {
+              "type": "commit",
+              "match": "Add specview — browser review for Spec Kit features extension to community catal",
               "confidence": 0.95,
               "details": "Matched commit signature: Co-authored-by:\\s*Copilot"
             }
@@ -10174,7 +11072,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-11-30T06:33:20.821013+00:00"
+      "scan_timestamp": "2026-12-01T14:38:21.928398+00:00"
     },
     {
       "name": "langchain",
@@ -10182,8 +11080,8 @@
       "html_url": "https://github.com/langchain-ai/langchain",
       "description": "The agent engineering platform.",
       "default_branch": "master",
-      "stars": 150167,
-      "forks": 25212,
+      "stars": 150239,
+      "forks": 25217,
       "primary_language": "Python",
       "topics": [
         "agents",
@@ -10208,7 +11106,7 @@
         "typescript"
       ],
       "created_at": "2022-10-17T02:58:36Z",
-      "pushed_at": "2026-11-30T04:43:06Z",
+      "pushed_at": "2026-12-01T14:35:14Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -10429,7 +11327,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:42.141248+00:00"
+      "scan_timestamp": "2026-12-01T14:39:10.611992+00:00"
     },
     {
       "name": "orca",
@@ -10437,8 +11335,8 @@
       "html_url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "default_branch": "main",
-      "stars": 145824,
-      "forks": 9352,
+      "stars": 148855,
+      "forks": 9535,
       "primary_language": "TypeScript",
       "topics": [
         "agent-ide",
@@ -10463,7 +11361,7 @@
         "yc-backed"
       ],
       "created_at": "2026-03-17T03:28:57Z",
-      "pushed_at": "2026-11-30T06:32:38Z",
+      "pushed_at": "2026-12-01T14:34:44Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -10482,6 +11380,12 @@
               "match": "src/main/runtime/agent-state-rules/claude.json",
               "confidence": 0.98,
               "details": "Matched configuration marker: claude.json"
+            },
+            {
+              "type": "commit",
+              "match": "fix(sidebar): keep the worktree list scrollbar lane stable on hover (#54052)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
           ]
         },
@@ -10607,6 +11511,12 @@
             {
               "type": "config",
               "match": "src/renderer/src/components/ui/dialog-parts.tsx",
+              "confidence": 0.9,
+              "details": "Matched path pattern regex: components/ui/"
+            },
+            {
+              "type": "config",
+              "match": "src/renderer/src/components/ui/dialog.test.tsx",
               "confidence": 0.9,
               "details": "Matched path pattern regex: components/ui/"
             },
@@ -10881,6 +11791,12 @@
           },
           {
             "type": "config",
+            "match": "mobile/src/session/native-chat/mcp/MobileNativeChatMcpPasteBox.tsx",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "mobile/src/session/native-chat/mcp/MobileNativeChatMcpTray.tsx",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -10918,6 +11834,12 @@
           {
             "type": "config",
             "match": "src/cli/mcp/mcp-caller-workspace.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/cli/mcp/mcp-command-launch.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -11079,7 +12001,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:00.870601+00:00"
+      "scan_timestamp": "2026-12-01T14:37:40.310382+00:00"
     },
     {
       "name": "system-prompts-and-models-of-ai-tools",
@@ -11087,8 +12009,8 @@
       "html_url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "default_branch": "main",
-      "stars": 144938,
-      "forks": 34607,
+      "stars": 144952,
+      "forks": 34609,
       "primary_language": null,
       "topics": [
         "ai",
@@ -11123,7 +12045,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-11-30T06:33:21.269246+00:00"
+      "scan_timestamp": "2026-12-01T14:38:23.546575+00:00"
     },
     {
       "name": "Agent-Reach",
@@ -11131,8 +12053,8 @@
       "html_url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "default_branch": "main",
-      "stars": 115989,
-      "forks": 10452,
+      "stars": 116387,
+      "forks": 10484,
       "primary_language": "Python",
       "topics": [
         "agent-infrastructure",
@@ -11211,7 +12133,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:26.276307+00:00"
+      "scan_timestamp": "2026-12-01T14:38:35.007049+00:00"
     },
     {
       "name": "gemini-cli",
@@ -11219,8 +12141,8 @@
       "html_url": "https://github.com/google-gemini/gemini-cli",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "default_branch": "main",
-      "stars": 109398,
-      "forks": 15040,
+      "stars": 109490,
+      "forks": 15054,
       "primary_language": "TypeScript",
       "topics": [
         "ai",
@@ -11232,7 +12154,7 @@
         "mcp-server"
       ],
       "created_at": "2025-04-17T17:04:31Z",
-      "pushed_at": "2026-11-30T01:14:00Z",
+      "pushed_at": "2026-12-01T01:36:53Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -11482,7 +12404,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:35.692812+00:00"
+      "scan_timestamp": "2026-12-01T14:38:55.749977+00:00"
     },
     {
       "name": "Scrapling",
@@ -11490,8 +12412,8 @@
       "html_url": "https://github.com/D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "default_branch": "main",
-      "stars": 107128,
-      "forks": 11265,
+      "stars": 107418,
+      "forks": 11304,
       "primary_language": "Python",
       "topics": [
         "ai",
@@ -11516,7 +12438,7 @@
         "xpath"
       ],
       "created_at": "2024-10-13T20:29:53Z",
-      "pushed_at": "2026-11-29T21:54:36Z",
+      "pushed_at": "2026-12-01T14:05:20Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -11537,16 +12459,672 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:36.566984+00:00"
+      "scan_timestamp": "2026-12-01T14:38:59.833936+00:00"
+    },
+    {
+      "name": "OmniRoute",
+      "full_name": "cheaper-inference/OmniRoute",
+      "html_url": "https://github.com/cheaper-inference/OmniRoute",
+      "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
+      "default_branch": "release/v3.8.55",
+      "stars": 91585,
+      "forks": 14341,
+      "primary_language": "TypeScript",
+      "topics": [
+        "a2a",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cline",
+        "codex",
+        "copilot",
+        "cursor",
+        "deepseek",
+        "free-ai",
+        "gemini",
+        "kimi",
+        "llm-gateway",
+        "mcp",
+        "openai",
+        "openai-proxy",
+        "qwen",
+        "token-saver"
+      ],
+      "created_at": "2026-02-13T12:38:31Z",
+      "pushed_at": "2026-12-01T12:58:24Z",
+      "is_ai_powered": true,
+      "detected_tools": [
+        {
+          "tool_name": "Claude Code",
+          "category": "coding_assistant",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "type": "config",
+              "match": "CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/am/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ar/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/az/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/bg/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/bn/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/bs/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/cs/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/da/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/de/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/el/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/es/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/et/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/fa/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/fi/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/fr/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ga/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/gu/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ha/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/he/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/hi/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/hr/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/hu/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/hy/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/id/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ig/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/it/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ja/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ka/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/km/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/kn/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ko/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/lt/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/lv/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ml/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/mr/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ms/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/mt/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/my/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ne/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/nl/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/no/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/or/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/pa/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/phi/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/pl/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/pt-BR/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/pt/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ro/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ru/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/si/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/sk/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/sl/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/sr/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/sv/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/sw/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ta/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/te/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/th/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/tr/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/uk-UA/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/ur/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/uz/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/vi/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/yo/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/zh-CN/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "docs/i18n/zh-TW/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "config",
+              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/commands",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: /\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/commands/bridge-check.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: /\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/hooks",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: /\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/hooks/log-tool.mjs",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: /\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/settings.json",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: /\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/skills",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: /\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/skills/bridge-proof",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: /\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/skills/bridge-proof/SKILL.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: /\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": "tests/fixtures/devin-bridge/e2e-workspace/CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            }
+          ]
+        },
+        {
+          "tool_name": "GitHub Copilot",
+          "category": "coding_assistant",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "type": "config",
+              "match": ".github/copilot-instructions.md",
+              "confidence": 0.95,
+              "details": "Matched configuration marker: .github/copilot-instructions.md"
+            }
+          ]
+        }
+      ],
+      "agent_detection": {
+        "is_agent_project": true,
+        "confidence": 0.95,
+        "categories": [
+          "General Agent Framework"
+        ],
+        "frameworks": [],
+        "evidence": [
+          {
+            "type": "config",
+            "match": "src/app/(dashboard)/dashboard/audit/mcp/page.tsx",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/(dashboard)/dashboard/mcp/layout.tsx",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/(dashboard)/dashboard/mcp/page.tsx",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/audit",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/audit/route.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/audit/stats",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/audit/stats/route.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/restart",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/restart/route.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/sse",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/sse/route.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/status",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/status/route.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/stream",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/stream/route.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/tools",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "src/app/api/mcp/tools/route.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/unit/mcp/bundle-no-sync-esm-await.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/unit/mcp/serverSmartFilter.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/unit/mcp/tool-cardinality.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/unit/mcp/tool-definition-reexport.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "topic",
+            "match": "Topic: ai-agents",
+            "confidence": 0.92,
+            "details": "Explicit AI Agent GitHub topic: 'ai-agents'"
+          }
+        ]
+      },
+      "scan_timestamp": "2026-12-01T14:38:09.583061+00:00"
     },
     {
       "name": "worldmonitor",
       "full_name": "koala73/worldmonitor",
       "html_url": "https://github.com/koala73/worldmonitor",
-      "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "default_branch": "main",
-      "stars": 91339,
-      "forks": 14200,
+      "stars": 91392,
+      "forks": 14210,
       "primary_language": "TypeScript",
       "topics": [
         "agent",
@@ -11564,7 +13142,7 @@
         "situation"
       ],
       "created_at": "2026-01-08T17:26:06Z",
-      "pushed_at": "2026-11-30T06:27:36Z",
+      "pushed_at": "2026-12-01T14:32:06Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -11574,27 +13152,34 @@
           "evidence": [
             {
               "type": "commit",
-              "match": "feat(news): media perspective panel with story and country coverage views (#1153",
+              "match": "fix(analyst): answer plain pricing questions from the product catalog (#11636) (",
               "confidence": 0.99,
               "details": "Matched commit signature: Co-authored-by:\\s*Devin"
             },
             {
               "type": "commit",
-              "match": "fix(map): settle renderer readiness when the SVG map chunk fails to load (#11539",
+              "match": "fix(analyst): prevent analytical queries from triggering dashboard actions (#116",
               "confidence": 0.99,
               "details": "Matched commit signature: Co-authored-by:\\s*Devin"
+            }
+          ]
+        },
+        {
+          "tool_name": "Claude Code",
+          "category": "coding_assistant",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "type": "commit",
+              "match": "refactor(panels): China panels and panel badges on the design language (batch 6)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "feat(news): label media perspective headline framing toward the subject country ",
-              "confidence": 0.99,
-              "details": "Matched commit signature: Co-authored-by:\\s*Devin"
-            },
-            {
-              "type": "commit",
-              "match": "feat(seo): dated war maps on three pilot crisis pages (#11513) (#11533)",
-              "confidence": 0.99,
-              "details": "Matched commit signature: Co-authored-by:\\s*Devin"
+              "match": "chore(deps): remove four unused dependencies (−175 packages, −576 MB node_module",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
           ]
         }
@@ -11834,6 +13419,12 @@
           {
             "type": "config",
             "match": "api/mcp/registry/_capital-flows.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "api/mcp/registry/_investigations-tools.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -12307,669 +13898,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:37.870893+00:00"
-    },
-    {
-      "name": "OmniRoute",
-      "full_name": "cheaper-inference/OmniRoute",
-      "html_url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
-      "default_branch": "release/v3.8.55",
-      "stars": 91225,
-      "forks": 14269,
-      "primary_language": "TypeScript",
-      "topics": [
-        "a2a",
-        "ai-agents",
-        "ai-gateway",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "cline",
-        "codex",
-        "copilot",
-        "cursor",
-        "deepseek",
-        "free-ai",
-        "gemini",
-        "kimi",
-        "llm-gateway",
-        "mcp",
-        "openai",
-        "openai-proxy",
-        "qwen",
-        "token-saver"
-      ],
-      "created_at": "2026-02-13T12:38:31Z",
-      "pushed_at": "2026-11-30T06:32:46Z",
-      "is_ai_powered": true,
-      "detected_tools": [
-        {
-          "tool_name": "Claude Code",
-          "category": "coding_assistant",
-          "confidence": 0.98,
-          "evidence": [
-            {
-              "type": "config",
-              "match": "CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/am/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ar/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/az/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/bg/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/bn/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/bs/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/cs/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/da/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/de/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/el/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/es/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/et/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/fa/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/fi/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/fr/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ga/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/gu/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ha/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/he/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/hi/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/hr/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/hu/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/hy/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/id/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ig/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/it/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ja/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ka/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/km/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/kn/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ko/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/lt/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/lv/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ml/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/mr/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ms/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/mt/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/my/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ne/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/nl/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/no/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/or/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/pa/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/phi/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/pl/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/pt-BR/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/pt/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ro/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ru/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/si/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/sk/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/sl/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/sr/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/sv/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/sw/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ta/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/te/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/th/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/tr/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/uk-UA/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/ur/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/uz/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/vi/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/yo/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/zh-CN/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "docs/i18n/zh-TW/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "config",
-              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/commands",
-              "confidence": 0.98,
-              "details": "Matched path pattern regex: /\\.claude/"
-            },
-            {
-              "type": "config",
-              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/commands/bridge-check.md",
-              "confidence": 0.98,
-              "details": "Matched path pattern regex: /\\.claude/"
-            },
-            {
-              "type": "config",
-              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/hooks",
-              "confidence": 0.98,
-              "details": "Matched path pattern regex: /\\.claude/"
-            },
-            {
-              "type": "config",
-              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/hooks/log-tool.mjs",
-              "confidence": 0.98,
-              "details": "Matched path pattern regex: /\\.claude/"
-            },
-            {
-              "type": "config",
-              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/settings.json",
-              "confidence": 0.98,
-              "details": "Matched path pattern regex: /\\.claude/"
-            },
-            {
-              "type": "config",
-              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/skills",
-              "confidence": 0.98,
-              "details": "Matched path pattern regex: /\\.claude/"
-            },
-            {
-              "type": "config",
-              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/skills/bridge-proof",
-              "confidence": 0.98,
-              "details": "Matched path pattern regex: /\\.claude/"
-            },
-            {
-              "type": "config",
-              "match": "tests/fixtures/devin-bridge/e2e-workspace/.claude/skills/bridge-proof/SKILL.md",
-              "confidence": 0.98,
-              "details": "Matched path pattern regex: /\\.claude/"
-            },
-            {
-              "type": "config",
-              "match": "tests/fixtures/devin-bridge/e2e-workspace/CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "commit",
-              "match": "Merge PR #21608: fix(anthropic): sanitize the Claude Code identity on official A",
-              "confidence": 0.98,
-              "details": "Matched commit signature: \\bClaude Code\\b"
-            }
-          ]
-        },
-        {
-          "tool_name": "GitHub Copilot",
-          "category": "coding_assistant",
-          "confidence": 0.95,
-          "evidence": [
-            {
-              "type": "config",
-              "match": ".github/copilot-instructions.md",
-              "confidence": 0.95,
-              "details": "Matched configuration marker: .github/copilot-instructions.md"
-            }
-          ]
-        }
-      ],
-      "agent_detection": {
-        "is_agent_project": true,
-        "confidence": 0.95,
-        "categories": [
-          "General Agent Framework"
-        ],
-        "frameworks": [],
-        "evidence": [
-          {
-            "type": "config",
-            "match": "src/app/(dashboard)/dashboard/audit/mcp/page.tsx",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/(dashboard)/dashboard/mcp/layout.tsx",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/(dashboard)/dashboard/mcp/page.tsx",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/audit",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/audit/route.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/audit/stats",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/audit/stats/route.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/restart",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/restart/route.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/sse",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/sse/route.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/status",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/status/route.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/stream",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/stream/route.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/tools",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/app/api/mcp/tools/route.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "tests/unit/mcp/bundle-no-sync-esm-await.test.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "tests/unit/mcp/serverSmartFilter.test.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "tests/unit/mcp/tool-cardinality.test.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "tests/unit/mcp/tool-definition-reexport.test.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "topic",
-            "match": "Topic: ai-agents",
-            "confidence": 0.92,
-            "details": "Explicit AI Agent GitHub topic: 'ai-agents'"
-          }
-        ]
-      },
-      "scan_timestamp": "2026-11-30T06:33:15.157709+00:00"
+      "scan_timestamp": "2026-12-01T14:39:02.058129+00:00"
     },
     {
       "name": "deer-flow",
@@ -12977,8 +13906,8 @@
       "html_url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "default_branch": "main",
-      "stars": 85976,
-      "forks": 12146,
+      "stars": 86039,
+      "forks": 12160,
       "primary_language": "Python",
       "topics": [
         "agent",
@@ -13001,7 +13930,7 @@
         "typescript"
       ],
       "created_at": "2025-05-07T02:50:19Z",
-      "pushed_at": "2026-11-30T02:45:53Z",
+      "pushed_at": "2026-12-01T10:27:36Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -13598,7 +14527,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:43.582784+00:00"
+      "scan_timestamp": "2026-12-01T14:39:14.848651+00:00"
     },
     {
       "name": "career-ops",
@@ -13606,8 +14535,8 @@
       "html_url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
       "default_branch": "main",
-      "stars": 85579,
-      "forks": 15638,
+      "stars": 85879,
+      "forks": 15687,
       "primary_language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -13632,7 +14561,7 @@
         "resume"
       ],
       "created_at": "2026-04-04T18:21:18Z",
-      "pushed_at": "2026-11-30T06:03:06Z",
+      "pushed_at": "2026-12-01T14:31:41Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -13666,49 +14595,25 @@
             },
             {
               "type": "commit",
-              "match": "chore(employers): fold the inbox of #8039 into the registry (#8040)",
+              "match": "fix(i18n): add GitHub evidence freshness and the dealbreaker gate to localized e",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "feat(employers): 51 ClearCompany career sites, each checked live (#8039)",
+              "match": "chore(web): delete unused CopyableCommand and ui StatCard (#8195)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "chore(employers): fold the inbox of #8026 into the registry (#8028)",
+              "match": "feat(google): opt-in read of the public jobs/feed.xml (#8184)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "feat(employers): 1,555 more SmartRecruiters boards, each checked live (#8026)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "chore(employers): fold the inbox of #8019 into the registry (#8024)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "i18n(vi): add the data root and tracker path rules to _shared.md (#8018)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "chore(web): remove the unused newDrivePage export (#8013)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "feat(employers): 2,035 SmartRecruiters boards, each checked live (#8019)",
+              "match": "fix(providers): wellfound reads the paginated company job list, not the 10-job p",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
@@ -13761,12 +14666,6 @@
               "match": "web/src/components/ui/skeleton.tsx",
               "confidence": 0.9,
               "details": "Matched path pattern regex: components/ui/"
-            },
-            {
-              "type": "config",
-              "match": "web/src/components/ui/stat-card.tsx",
-              "confidence": 0.9,
-              "details": "Matched path pattern regex: components/ui/"
             }
           ]
         }
@@ -13793,7 +14692,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:27.144981+00:00"
+      "scan_timestamp": "2026-12-01T14:38:36.250525+00:00"
     },
     {
       "name": "OpenMontage",
@@ -13801,8 +14700,8 @@
       "html_url": "https://github.com/OpenMontageInc/OpenMontage",
       "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
       "default_branch": "main",
-      "stars": 84353,
-      "forks": 11514,
+      "stars": 84824,
+      "forks": 11576,
       "primary_language": "Python",
       "topics": [
         "agent",
@@ -17061,7 +17960,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:22.201683+00:00"
+      "scan_timestamp": "2026-12-01T14:38:27.800955+00:00"
     },
     {
       "name": "ruflo",
@@ -17069,8 +17968,8 @@
       "html_url": "https://github.com/ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "default_branch": "main",
-      "stars": 82675,
-      "forks": 9738,
+      "stars": 82734,
+      "forks": 9749,
       "primary_language": "TypeScript",
       "topics": [
         "agent-memory",
@@ -17095,7 +17994,7 @@
         "vector-search"
       ],
       "created_at": "2025-06-02T21:24:20Z",
-      "pushed_at": "2026-11-30T03:53:52Z",
+      "pushed_at": "2026-12-01T07:24:57Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -24257,15 +25156,27 @@
             },
             {
               "type": "commit",
-              "match": "fix(hooks): pre-bash fails closed under cmd.exe and blocks Windows drive wipes (",
+              "match": "fix(phone-host): Teams & swarm view, live terminal kept on a late cancel, chat f",
               "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+              "details": "Matched commit signature: \\bClaude Code\\b"
             },
             {
               "type": "commit",
-              "match": "dream(memory): fix CacheManager.clear() previousSize always 0 (evaluated) (#5174",
+              "match": "feat(phone-host): chat view, Stop, file picker and quick commands for Claude and",
               "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+              "details": "Matched commit signature: \\bClaude Code\\b"
+            },
+            {
+              "type": "commit",
+              "match": "fix(plugins): Codex hook manifests for every function-hook plugin (#3688) (#5206",
+              "confidence": 0.98,
+              "details": "Matched commit signature: \\bClaude Code\\b"
+            },
+            {
+              "type": "commit",
+              "match": "feat: ruflo phone — pair the RuFlo/Orca phone app with the CLI (opt-in @claude-f",
+              "confidence": 0.98,
+              "details": "Matched commit signature: \\bClaude Code\\b"
             }
           ]
         },
@@ -27301,12 +28212,6 @@
             "details": "MCP configuration detected in project files."
           },
           {
-            "type": "dependency",
-            "match": "NPM: @modelcontextprotocol/sdk",
-            "confidence": 0.95,
-            "details": "Dependency '@modelcontextprotocol/sdk' belongs to Model Context Protocol (MCP)"
-          },
-          {
             "type": "topic",
             "match": "Topic: mcp-server",
             "confidence": 0.9,
@@ -27338,7 +28243,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:38.789134+00:00"
+      "scan_timestamp": "2026-12-01T14:39:03.401247+00:00"
     },
     {
       "name": "ppt-master",
@@ -27346,8 +28251,8 @@
       "html_url": "https://github.com/hugohe3/ppt-master",
       "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
       "default_branch": "main",
-      "stars": 81273,
-      "forks": 6319,
+      "stars": 81677,
+      "forks": 6348,
       "primary_language": "Python",
       "topics": [
         "ai-agent",
@@ -27362,7 +28267,7 @@
         "slides"
       ],
       "created_at": "2025-12-10T06:54:33Z",
-      "pushed_at": "2026-11-28T02:53:01Z",
+      "pushed_at": "2026-12-01T13:07:26Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -27395,7 +28300,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:28.160691+00:00"
+      "scan_timestamp": "2026-12-01T14:38:39.579129+00:00"
     },
     {
       "name": "ai-agents-for-beginners",
@@ -27403,8 +28308,8 @@
       "html_url": "https://github.com/microsoft/ai-agents-for-beginners",
       "description": "18 Lessons to Get Started Building AI Agents",
       "default_branch": "main",
-      "stars": 81271,
-      "forks": 26588,
+      "stars": 81375,
+      "forks": 26646,
       "primary_language": "Jupyter Notebook",
       "topics": [
         "agentic-ai",
@@ -27495,7 +28400,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:00.218392+00:00"
+      "scan_timestamp": "2026-12-01T14:39:54.456007+00:00"
     },
     {
       "name": "learn-claude-code",
@@ -27503,8 +28408,8 @@
       "html_url": "https://github.com/shareAI-lab/learn-claude-code",
       "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
       "default_branch": "main",
-      "stars": 81074,
-      "forks": 12926,
+      "stars": 81181,
+      "forks": 12942,
       "primary_language": "Python",
       "topics": [
         "agent",
@@ -27564,7 +28469,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:28.892245+00:00"
+      "scan_timestamp": "2026-12-01T14:38:42.318225+00:00"
     },
     {
       "name": "daily_stock_analysis",
@@ -27572,8 +28477,8 @@
       "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "default_branch": "main",
-      "stars": 75400,
-      "forks": 59096,
+      "stars": 75583,
+      "forks": 59250,
       "primary_language": "Python",
       "topics": [
         "a-stock",
@@ -27585,7 +28490,7 @@
         "quantitative-trading"
       ],
       "created_at": "2026-01-10T06:43:20Z",
-      "pushed_at": "2026-11-29T15:09:22Z",
+      "pushed_at": "2026-11-30T23:57:22Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -27673,7 +28578,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:29.891448+00:00"
+      "scan_timestamp": "2026-12-01T14:38:44.783706+00:00"
     },
     {
       "name": "Front-End-Checklist",
@@ -27681,8 +28586,8 @@
       "html_url": "https://github.com/thedaviddias/Front-End-Checklist",
       "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
       "default_branch": "main",
-      "stars": 74881,
-      "forks": 6775,
+      "stars": 74897,
+      "forks": 6772,
       "primary_language": "MDX",
       "topics": [
         "ai-agent",
@@ -28389,7 +29294,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:30.821214+00:00"
+      "scan_timestamp": "2026-12-01T14:38:46.294699+00:00"
     },
     {
       "name": "context7",
@@ -28397,8 +29302,8 @@
       "html_url": "https://github.com/upstash/context7",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "default_branch": "master",
-      "stars": 65670,
-      "forks": 3285,
+      "stars": 65736,
+      "forks": 3293,
       "primary_language": "TypeScript",
       "topics": [
         "llm",
@@ -28407,7 +29312,7 @@
         "vibe-coding"
       ],
       "created_at": "2025-03-26T23:40:39Z",
-      "pushed_at": "2026-11-28T20:11:19Z",
+      "pushed_at": "2026-12-01T14:02:22Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -28420,6 +29325,12 @@
               "match": "examples/eve-docs-agent/CLAUDE.md",
               "confidence": 0.98,
               "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "commit",
+              "match": "CTX7-4168: Report team skill calls to the app for the Skills over MCP admin page",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
           ]
         }
@@ -28546,6 +29457,12 @@
           {
             "type": "config",
             "match": "packages/mcp/src/lib/api.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "packages/mcp/src/lib/app-sync.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -28702,6 +29619,12 @@
           {
             "type": "config",
             "match": "packages/mcp/src/lib/team-skills-snapshot.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "packages/mcp/src/lib/team-skills-usage.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -28905,6 +29828,12 @@
           },
           {
             "type": "config",
+            "match": "packages/mcp/test/team-skills-usage.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "packages/mcp/test/telemetry-disabled.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -28989,7 +29918,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:39.788720+00:00"
+      "scan_timestamp": "2026-12-01T14:39:04.606080+00:00"
     },
     {
       "name": "TrendRadar",
@@ -28997,8 +29926,8 @@
       "html_url": "https://github.com/sansan0/TrendRadar",
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
       "default_branch": "master",
-      "stars": 63968,
-      "forks": 24940,
+      "stars": 64006,
+      "forks": 24941,
       "primary_language": "TypeScript",
       "topics": [
         "ai",
@@ -29058,7 +29987,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:40.508979+00:00"
+      "scan_timestamp": "2026-12-01T14:39:05.555701+00:00"
     },
     {
       "name": "autogen",
@@ -29066,8 +29995,8 @@
       "html_url": "https://github.com/microsoft/autogen",
       "description": "A programming framework for agentic AI",
       "default_branch": "main",
-      "stars": 61968,
-      "forks": 9430,
+      "stars": 61962,
+      "forks": 9436,
       "primary_language": "Python",
       "topics": [
         "agentic",
@@ -29341,7 +30270,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:01.287665+00:00"
+      "scan_timestamp": "2026-12-01T14:39:57.377515+00:00"
     },
     {
       "name": "ai-agent-book",
@@ -29349,8 +30278,8 @@
       "html_url": "https://github.com/bojieli/ai-agent-book",
       "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
       "default_branch": "main",
-      "stars": 60314,
-      "forks": 7085,
+      "stars": 60534,
+      "forks": 7111,
       "primary_language": "Python",
       "topics": [
         "agent",
@@ -29368,7 +30297,7 @@
         "reinforcement-learning"
       ],
       "created_at": "2025-09-09T02:41:44Z",
-      "pushed_at": "2026-11-29T10:59:03Z",
+      "pushed_at": "2026-12-01T12:04:01Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -29381,6 +30310,18 @@
               "match": "chapter9/browser-use-rpa/browser-use/CLAUDE.md",
               "confidence": 0.98,
               "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "commit",
+              "match": "fix(ch5/video-edit): chain atempo so slow-mo beyond 2x keeps audio as long as vi",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "Translate the chapter 5 sandbox lab and align Russian wording with the Chinese s",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
@@ -29403,42 +30344,6 @@
             {
               "type": "commit",
               "match": "ci: check that zh-TW figures are outlined instead of requiring PingFang (#1292)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "build(he): set Hebrew text at the size and spacing of the other editions",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "build(zhtw): leave the reference answers out of the PDF, as the Chinese original",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(pdf): outline figure text in the Japanese, Korean and Traditional Chinese PD",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(pdf): keep the reference answers out of the chapter question box (#1288)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "i18n(ta): retranslate to the 3.0 edition (#1279)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "Sync the Russian translation with the revised multi-agent chapter and Muse examp",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
@@ -29555,7 +30460,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:32.473243+00:00"
+      "scan_timestamp": "2026-12-01T14:38:49.422494+00:00"
     },
     {
       "name": "chrome-devtools-mcp",
@@ -29563,8 +30468,8 @@
       "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "default_branch": "main",
-      "stars": 59874,
-      "forks": 4842,
+      "stars": 60058,
+      "forks": 4844,
       "primary_language": "TypeScript",
       "topics": [
         "browser",
@@ -29577,9 +30482,23 @@
         "puppeteer"
       ],
       "created_at": "2025-09-11T10:39:55Z",
-      "pushed_at": "2026-11-30T05:21:31Z",
+      "pushed_at": "2026-12-01T14:29:16Z",
       "is_ai_powered": true,
-      "detected_tools": [],
+      "detected_tools": [
+        {
+          "tool_name": "Claude Code",
+          "category": "coding_assistant",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "type": "commit",
+              "match": "fix(console): dispose the arguments of dropped console messages (#3409)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: \\bClaude Code\\b"
+            }
+          ]
+        }
+      ],
       "agent_detection": {
         "is_agent_project": true,
         "confidence": 0.95,
@@ -29604,7 +30523,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:41.158410+00:00"
+      "scan_timestamp": "2026-12-01T14:39:06.524283+00:00"
     },
     {
       "name": "codebase-memory-mcp",
@@ -29612,8 +30531,8 @@
       "html_url": "https://github.com/DeusData/codebase-memory-mcp",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "default_branch": "main",
-      "stars": 49347,
-      "forks": 4146,
+      "stars": 49431,
+      "forks": 4153,
       "primary_language": "C",
       "topics": [
         "aider",
@@ -30086,7 +31005,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:07.034722+00:00"
+      "scan_timestamp": "2026-12-01T14:37:53.905544+00:00"
     },
     {
       "name": "langgraph",
@@ -30094,8 +31013,8 @@
       "html_url": "https://github.com/langchain-ai/langgraph",
       "description": "Build resilient agents.",
       "default_branch": "main",
-      "stars": 45598,
-      "forks": 7894,
+      "stars": 45661,
+      "forks": 7912,
       "primary_language": "Python",
       "topics": [
         "agents",
@@ -30118,7 +31037,7 @@
         "rag"
       ],
       "created_at": "2023-08-09T18:33:12Z",
-      "pushed_at": "2026-11-29T00:33:12Z",
+      "pushed_at": "2026-12-01T06:23:59Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -30197,7 +31116,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:44.867801+00:00"
+      "scan_timestamp": "2026-12-01T14:39:17.793695+00:00"
     },
     {
       "name": "agents",
@@ -30205,8 +31124,8 @@
       "html_url": "https://github.com/wshobson/agents",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "default_branch": "main",
-      "stars": 43076,
-      "forks": 4572,
+      "stars": 43108,
+      "forks": 4574,
       "primary_language": "Python",
       "topics": [
         "agent-skills",
@@ -30325,7 +31244,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:01.726756+00:00"
+      "scan_timestamp": "2026-12-01T14:37:42.579383+00:00"
     },
     {
       "name": "chatbox",
@@ -30333,8 +31252,8 @@
       "html_url": "https://github.com/chatboxai/chatbox",
       "description": "Powerful AI Client",
       "default_branch": "main",
-      "stars": 42570,
-      "forks": 4376,
+      "stars": 42583,
+      "forks": 4382,
       "primary_language": "TypeScript",
       "topics": [
         "assistant",
@@ -30351,7 +31270,7 @@
         "openai"
       ],
       "created_at": "2023-03-06T12:22:15Z",
-      "pushed_at": "2026-11-18T03:40:30Z",
+      "pushed_at": "2026-12-01T12:48:46Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -30723,7 +31642,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:22.943332+00:00"
+      "scan_timestamp": "2026-12-01T14:38:29.904945+00:00"
     },
     {
       "name": "CopilotKit",
@@ -30731,8 +31650,8 @@
       "html_url": "https://github.com/CopilotKit/CopilotKit",
       "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
       "default_branch": "main",
-      "stars": 39056,
-      "forks": 4871,
+      "stars": 39076,
+      "forks": 4872,
       "primary_language": "TypeScript",
       "topics": [
         "agent",
@@ -30757,7 +31676,7 @@
         "typescript"
       ],
       "created_at": "2023-06-19T04:08:31Z",
-      "pushed_at": "2026-11-30T00:42:17Z",
+      "pushed_at": "2026-12-01T14:26:59Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -30977,19 +31896,37 @@
             },
             {
               "type": "commit",
-              "match": "docs(shell-docs): write the early-access channel pages for the reader (#8591)",
+              "match": "feat(core): add defaultWebMCPTools to expose every frontend tool to WebMCP (#857",
               "confidence": 0.98,
               "details": "Matched commit signature: \\bClaude Code\\b"
             },
             {
               "type": "commit",
-              "match": "docs(shell-docs): show each channel feature, and end the list with links",
+              "match": "ci(pkg-pr-new): use the Node version from .nvmrc",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "docs(shell-docs): shorten the early-access channel pages to what a person sees",
+              "match": "docs: say webmcp: true, not just webmcp, where a tool opts in",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "docs(shell-docs): drop leftover on-by-default WebMCP wording",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "docs(shell-docs): document WebMCP as opt-in with defaultWebMCPTools",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "feat(core): make defaultWebMCPTools opt-in",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
@@ -38608,7 +39545,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:25.005444+00:00"
+      "scan_timestamp": "2026-12-01T14:38:33.073101+00:00"
     },
     {
       "name": "context-mode",
@@ -38616,8 +39553,8 @@
       "html_url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "default_branch": "main",
-      "stars": 34608,
-      "forks": 2389,
+      "stars": 34655,
+      "forks": 2394,
       "primary_language": "JavaScript",
       "topics": [
         "antigravity",
@@ -38642,7 +39579,7 @@
         "zed-extension"
       ],
       "created_at": "2026-02-23T05:56:28Z",
-      "pushed_at": "2026-11-30T03:30:31Z",
+      "pushed_at": "2026-12-01T03:38:20Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -38713,7 +39650,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:25.707945+00:00"
+      "scan_timestamp": "2026-12-01T14:38:34.244480+00:00"
     },
     {
       "name": "9router",
@@ -38721,8 +39658,8 @@
       "html_url": "https://github.com/decolua/9router",
       "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
       "default_branch": "master",
-      "stars": 33005,
-      "forks": 6466,
+      "stars": 33052,
+      "forks": 6478,
       "primary_language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -38822,7 +39759,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:15.829533+00:00"
+      "scan_timestamp": "2026-12-01T14:38:10.740227+00:00"
     },
     {
       "name": "deepagents",
@@ -38830,8 +39767,8 @@
       "html_url": "https://github.com/langchain-ai/deepagents",
       "description": "The batteries-included agent harness.",
       "default_branch": "main",
-      "stars": 31680,
-      "forks": 4484,
+      "stars": 31722,
+      "forks": 4488,
       "primary_language": "Python",
       "topics": [
         "ai",
@@ -38844,9 +39781,23 @@
         "typescript"
       ],
       "created_at": "2025-07-27T23:07:53Z",
-      "pushed_at": "2026-11-30T05:40:23Z",
+      "pushed_at": "2026-12-01T14:26:58Z",
       "is_ai_powered": true,
-      "detected_tools": [],
+      "detected_tools": [
+        {
+          "tool_name": "Claude Code",
+          "category": "coding_assistant",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "type": "commit",
+              "match": "perf(code): stop waiting on MCP discovery at startup and discover each server on",
+              "confidence": 0.98,
+              "details": "Matched commit signature: \\bClaude Code\\b"
+            }
+          ]
+        }
+      ],
       "agent_detection": {
         "is_agent_project": true,
         "confidence": 0.95,
@@ -38877,7 +39828,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:45.925317+00:00"
+      "scan_timestamp": "2026-12-01T14:39:19.260628+00:00"
     },
     {
       "name": "GenAI_Agents",
@@ -38885,8 +39836,8 @@
       "html_url": "https://github.com/NirDiamant/GenAI_Agents",
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
       "default_branch": "main",
-      "stars": 25163,
-      "forks": 4208,
+      "stars": 25168,
+      "forks": 4214,
       "primary_language": "Jupyter Notebook",
       "topics": [
         "agentic-ai",
@@ -39056,7 +40007,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:46.571718+00:00"
+      "scan_timestamp": "2026-12-01T14:39:20.319866+00:00"
     },
     {
       "name": "agency-agents-zh",
@@ -39064,8 +40015,8 @@
       "html_url": "https://github.com/jnMetaCode/agency-agents-zh",
       "description": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。",
       "default_branch": "main",
-      "stars": 22403,
-      "forks": 3586,
+      "stars": 22460,
+      "forks": 3591,
       "primary_language": "Shell",
       "topics": [
         "agency-orchestrator",
@@ -39089,7 +40040,7 @@
         "workflow"
       ],
       "created_at": "2026-03-06T11:11:51Z",
-      "pushed_at": "2026-11-29T09:09:15Z",
+      "pushed_at": "2026-12-01T06:55:39Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -39114,7 +40065,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:02.486623+00:00"
+      "scan_timestamp": "2026-12-01T14:37:44.490578+00:00"
     },
     {
       "name": "agents-towards-production",
@@ -39122,8 +40073,8 @@
       "html_url": "https://github.com/NirDiamant/agents-towards-production",
       "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
       "default_branch": "main",
-      "stars": 21968,
-      "forks": 2900,
+      "stars": 21971,
+      "forks": 2899,
       "primary_language": "Jupyter Notebook",
       "topics": [
         "agent",
@@ -39255,7 +40206,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:47.298862+00:00"
+      "scan_timestamp": "2026-12-01T14:39:22.776764+00:00"
     },
     {
       "name": "eliza",
@@ -39263,8 +40214,8 @@
       "html_url": "https://github.com/elizaOS/eliza",
       "description": "Open source agentic operating system",
       "default_branch": "develop",
-      "stars": 19934,
-      "forks": 5907,
+      "stars": 19941,
+      "forks": 5909,
       "primary_language": "Java",
       "topics": [
         "agent",
@@ -39284,7 +40235,7 @@
         "telegram"
       ],
       "created_at": "2024-07-09T07:55:40Z",
-      "pushed_at": "2026-11-30T06:28:41Z",
+      "pushed_at": "2026-12-01T14:36:42Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -39330,7 +40281,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:03.776468+00:00"
+      "scan_timestamp": "2026-12-01T14:40:01.177543+00:00"
     },
     {
       "name": "ai-pdf-chatbot-langchain",
@@ -39338,8 +40289,8 @@
       "html_url": "https://github.com/mayooear/ai-pdf-chatbot-langchain",
       "description": "AI PDF chatbot agent built with LangChain & LangGraph ",
       "default_branch": "main",
-      "stars": 16570,
-      "forks": 3224,
+      "stars": 16568,
+      "forks": 3222,
       "primary_language": "TypeScript",
       "topics": [
         "agents",
@@ -39690,7 +40641,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:48.035575+00:00"
+      "scan_timestamp": "2026-12-01T14:39:24.583131+00:00"
     },
     {
       "name": "AgentGuide",
@@ -39698,8 +40649,8 @@
       "html_url": "https://github.com/adongwanai/AgentGuide",
       "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
       "default_branch": "main",
-      "stars": 12368,
-      "forks": 1168,
+      "stars": 12426,
+      "forks": 1173,
       "primary_language": "MDX",
       "topics": [
         "agentic-rl",
@@ -39766,7 +40717,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:50.493957+00:00"
+      "scan_timestamp": "2026-12-01T14:39:30.581719+00:00"
     },
     {
       "name": "magentic-ui",
@@ -39791,7 +40742,7 @@
         "ui"
       ],
       "created_at": "2025-05-05T20:24:30Z",
-      "pushed_at": "2026-11-16T20:25:56Z",
+      "pushed_at": "2026-12-01T06:53:19Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -39899,7 +40850,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:02.170483+00:00"
+      "scan_timestamp": "2026-12-01T14:39:59.061114+00:00"
     },
     {
       "name": "AiSOC",
@@ -39907,8 +40858,8 @@
       "html_url": "https://github.com/beenuar/AiSOC",
       "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
       "default_branch": "main",
-      "stars": 8581,
-      "forks": 914,
+      "stars": 8676,
+      "forks": 922,
       "primary_language": "Python",
       "topics": [
         "agentic-ai",
@@ -39933,7 +40884,7 @@
         "threat-intelligence"
       ],
       "created_at": "2026-05-02T03:30:19Z",
-      "pushed_at": "2026-11-30T06:24:59Z",
+      "pushed_at": "2026-12-01T08:35:12Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -40433,7 +41384,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:49.659997+00:00"
+      "scan_timestamp": "2026-12-01T14:39:28.066457+00:00"
     },
     {
       "name": "crewAI-examples",
@@ -40442,7 +41393,7 @@
       "description": "A collection of examples that show how to use CrewAI framework to automate workflows.",
       "default_branch": "main",
       "stars": 6163,
-      "forks": 2221,
+      "forks": 2220,
       "primary_language": "Jupyter Notebook",
       "topics": [
         "crewai",
@@ -40492,7 +41443,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:51.769299+00:00"
+      "scan_timestamp": "2026-12-01T14:39:35.123305+00:00"
     },
     {
       "name": "agentops",
@@ -40500,8 +41451,8 @@
       "html_url": "https://github.com/AgentOps-AI/agentops",
       "description": "Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI Agents SDK, Langchain, Autogen, AG2, and CamelAI",
       "default_branch": "main",
-      "stars": 5978,
-      "forks": 666,
+      "stars": 5979,
+      "forks": 665,
       "primary_language": "Python",
       "topics": [
         "agent",
@@ -41222,7 +42173,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:52.864619+00:00"
+      "scan_timestamp": "2026-12-01T14:39:37.898958+00:00"
     },
     {
       "name": "folkbench",
@@ -41230,8 +42181,8 @@
       "html_url": "https://github.com/Folkbench/folkbench",
       "description": "AI API 中转站推荐与评测：中转站排行榜、中转站检测、Claude / GPT / Gemini 中转站对比 · AI API relay rankings · Folkbench Switch for Claude Code, Codex & Gemini CLI",
       "default_branch": "main",
-      "stars": 4720,
-      "forks": 27,
+      "stars": 5032,
+      "forks": 29,
       "primary_language": "TypeScript",
       "topics": [
         "ai-coding",
@@ -41256,7 +42207,7 @@
         "tauri"
       ],
       "created_at": "2026-10-02T09:50:45Z",
-      "pushed_at": "2026-11-29T20:58:45Z",
+      "pushed_at": "2026-12-01T03:16:10Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -41388,7 +42339,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-11-30T06:33:08.006988+00:00"
+      "scan_timestamp": "2026-12-01T14:37:56.350213+00:00"
     },
     {
       "name": "costrict",
@@ -41396,7 +42347,7 @@
       "html_url": "https://github.com/zgsm-ai/costrict",
       "description": "Costrict - strict AI coder for enterprises, quality first, including AI Agent, AI CodeReview, AI Completion. ",
       "default_branch": "main",
-      "stars": 4463,
+      "stars": 4464,
       "forks": 205,
       "primary_language": "TypeScript",
       "topics": [
@@ -42566,7 +43517,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:16.957346+00:00"
+      "scan_timestamp": "2026-12-01T14:38:13.882137+00:00"
     },
     {
       "name": "atmosphere",
@@ -42574,7 +43525,7 @@
       "html_url": "https://github.com/Atmosphere/atmosphere",
       "description": "Portable AI agent runtime for the JVM. One @Agent class runs on Spring AI, LangChain4j, Anthropic, or 9 more behind one SPI. Token streaming, tool calls, human approvals, and governance over WebSocket, SSE, gRPC, or WebTransport/HTTP3. Speaks MCP, A2A, and AG-UI.",
       "default_branch": "main",
-      "stars": 3842,
+      "stars": 3843,
       "forks": 765,
       "primary_language": "Java",
       "topics": [
@@ -43776,7 +44727,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:54.279421+00:00"
+      "scan_timestamp": "2026-12-01T14:39:41.861932+00:00"
     },
     {
       "name": "agent-rules-books",
@@ -43784,8 +44735,8 @@
       "html_url": "https://github.com/ciembor/agent-rules-books",
       "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
       "default_branch": "main",
-      "stars": 3389,
-      "forks": 598,
+      "stars": 3403,
+      "forks": 601,
       "primary_language": null,
       "topics": [
         "agent-rules",
@@ -43834,7 +44785,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:02.946856+00:00"
+      "scan_timestamp": "2026-12-01T14:37:45.015629+00:00"
     },
     {
       "name": "WindsurfAPI",
@@ -43842,7 +44793,7 @@
       "html_url": "https://github.com/dwgx/WindsurfAPI",
       "description": "Turn Windsurf / Devin Desktop's 100+ AI models (Claude, GPT, Gemini, DeepSeek, Kimi, GLM, SWE) into OpenAI-, Anthropic- & Gemini-compatible APIs. Zero-dependency self-hosted reverse proxy for Claude Code, Cline & Cursor. 把 Windsurf/Devin 云端 100+ 模型变成三套兼容 API。",
       "default_branch": "master",
-      "stars": 3160,
+      "stars": 3158,
       "forks": 626,
       "primary_language": "JavaScript",
       "topics": [
@@ -43868,7 +44819,7 @@
         "windsurf"
       ],
       "created_at": "2026-04-09T09:42:05Z",
-      "pushed_at": "2026-11-30T02:14:50Z",
+      "pushed_at": "2026-12-01T02:18:08Z",
       "is_ai_powered": false,
       "detected_tools": [],
       "agent_detection": {
@@ -43878,7 +44829,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-11-30T06:33:17.612925+00:00"
+      "scan_timestamp": "2026-12-01T14:38:15.812679+00:00"
     },
     {
       "name": "ruler",
@@ -44004,7 +44955,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:08.632019+00:00"
+      "scan_timestamp": "2026-12-01T14:37:57.717823+00:00"
     },
     {
       "name": "Agent2API",
@@ -44012,8 +44963,8 @@
       "html_url": "https://github.com/aimod-cc/Agent2API",
       "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
       "default_branch": "main",
-      "stars": 2908,
-      "forks": 794,
+      "stars": 2981,
+      "forks": 808,
       "primary_language": "Rust",
       "topics": [
         "accio",
@@ -44027,7 +44978,7 @@
         "trae"
       ],
       "created_at": "2026-09-11T07:42:14Z",
-      "pushed_at": "2026-11-29T16:44:43Z",
+      "pushed_at": "2026-12-01T14:28:30Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -44051,7 +45002,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-11-30T06:33:18.420504+00:00"
+      "scan_timestamp": "2026-12-01T14:38:17.823504+00:00"
     },
     {
       "name": "jcodemunch-mcp",
@@ -44059,7 +45010,7 @@
       "html_url": "https://github.com/jgravelle/jcodemunch-mcp",
       "description": "Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. Works with Claude Code, Cursor, Codex and any MCP client. Free for non-commercial use; commercial use needs a one-time license.",
       "default_branch": "main",
-      "stars": 2877,
+      "stars": 2875,
       "forks": 378,
       "primary_language": "Python",
       "topics": [
@@ -44085,7 +45036,7 @@
         "windsurf"
       ],
       "created_at": "2026-02-09T01:58:27Z",
-      "pushed_at": "2026-11-30T04:16:42Z",
+      "pushed_at": "2026-12-01T13:06:50Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -44359,31 +45310,43 @@
             },
             {
               "type": "commit",
-              "match": "release: v1.108.510 - a Rust use of a sibling workspace crate reaches the file i",
+              "match": "release: v1.108.517 - a Scala import rename is recorded, and the dependency grap",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "fix: one Cargo dependency record per table (L-367 review 3)",
+              "match": "test: __edge_pairs__ is a synthesised table key (L-357)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "fix: L-367 review round 2 - target files and build deps are scoped; strings do n",
+              "match": "Merge fix/l357-dependency-graph-compact-edges into fix/l377-scala-import-renames",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "fix: L-367 review round 1 - only a path dependency binds; the reader skips comme",
+              "match": "fix: an empty edge end rides as JSON; record the TS decoder gap (L-357 review)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "fix: a Rust use of a sibling workspace crate reaches the file it names (L-367)",
+              "match": "fix: the dependency graph is served in its compact form (L-357)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "Merge origin/main into fix/l377-scala-import-renames",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "release: v1.108.516 - a moved Java method keeps import static",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
@@ -44457,7 +45420,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:19.322089+00:00"
+      "scan_timestamp": "2026-12-01T14:38:19.338440+00:00"
     },
     {
       "name": "AIWriteX",
@@ -44465,7 +45428,7 @@
       "html_url": "https://github.com/iniwap/AIWriteX",
       "description": "AIWriteX - 微信公众号全自动AI工具：全网热搜舆情聚合+趋势分析+爆款选题+文章采集+一键生成排版发布 | AI自动配图 | 去AI味、过朱雀检测 | 支持小红书/百家号/头条等多平台 | 洗稿润色支持多账号 | 专家赛道 | 小绿书贴图 | 短视频文案 | 手机控制 | 小说连载 | 短剧剧本 | 爆文10w+神器",
       "default_branch": "main",
-      "stars": 2345,
+      "stars": 2353,
       "forks": 440,
       "primary_language": "Python",
       "topics": [
@@ -44491,7 +45454,7 @@
         "xiaohongshu"
       ],
       "created_at": "2025-04-02T07:28:12Z",
-      "pushed_at": "2026-11-27T10:57:24Z",
+      "pushed_at": "2026-12-01T12:32:21Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -44525,7 +45488,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:55.456706+00:00"
+      "scan_timestamp": "2026-12-01T14:39:44.251391+00:00"
     },
     {
       "name": "meridian",
@@ -44533,8 +45496,8 @@
       "html_url": "https://github.com/rynfar/meridian",
       "description": "Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, usage dashboard and Mac app. Antigravity preview available in 1.74.0.",
       "default_branch": "main",
-      "stars": 2225,
-      "forks": 257,
+      "stars": 2224,
+      "forks": 256,
       "primary_language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -44559,7 +45522,7 @@
         "proxy"
       ],
       "created_at": "2026-01-20T21:39:40Z",
-      "pushed_at": "2026-11-30T04:38:20Z",
+      "pushed_at": "2026-11-30T23:11:56Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -44610,7 +45573,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:09.558170+00:00"
+      "scan_timestamp": "2026-12-01T14:37:59.050713+00:00"
     },
     {
       "name": "mcp-memory-service",
@@ -44618,8 +45581,8 @@
       "html_url": "https://github.com/doobidoo/mcp-memory-service",
       "description": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
       "default_branch": "main",
-      "stars": 2169,
-      "forks": 437,
+      "stars": 2174,
+      "forks": 440,
       "primary_language": "Python",
       "topics": [
         "agent-memory",
@@ -44644,7 +45607,7 @@
         "vector-storage"
       ],
       "created_at": "2024-12-26T10:15:44Z",
-      "pushed_at": "2026-11-29T16:54:42Z",
+      "pushed_at": "2026-12-01T13:22:29Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -44936,9 +45899,22 @@
             },
             {
               "type": "commit",
-              "match": "fix(sync): forward delta-sync events a hybrid hub applied to its secondary (#150",
+              "match": "fix(handlers): import debug and time_parser from the real utils package (#1998) ",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            }
+          ]
+        },
+        {
+          "tool_name": "Cursor",
+          "category": "coding_assistant",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "type": "commit",
+              "match": "fix(dashboard): keep loading spinners centered while they spin (#2173)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
             }
           ]
         }
@@ -45015,7 +45991,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:56.545428+00:00"
+      "scan_timestamp": "2026-12-01T14:39:46.117671+00:00"
     },
     {
       "name": "DevDocs",
@@ -45023,7 +45999,7 @@
       "html_url": "https://github.com/cyberagiinc/DevDocs",
       "description": "Completely free, private, UI based Tech Documentation MCP server. Designed for coders and software developers in mind. Easily integrate into Cursor, Windsurf, Cline, Roo Code, Claude Desktop App ",
       "default_branch": "feature-main",
-      "stars": 2107,
+      "stars": 2109,
       "forks": 197,
       "primary_language": "TypeScript",
       "topics": [
@@ -45246,7 +46222,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:20.226704+00:00"
+      "scan_timestamp": "2026-12-01T14:38:20.759871+00:00"
     },
     {
       "name": "full-stack-ai-agent-template",
@@ -45254,8 +46230,8 @@
       "html_url": "https://github.com/vstorm-co/full-stack-ai-agent-template",
       "description": "Full-stack AI app generator — FastAPI + Next.js with AI Agents, RAG, streaming, auth, and 20+ integrations out of the box.",
       "default_branch": "main",
-      "stars": 2011,
-      "forks": 398,
+      "stars": 2014,
+      "forks": 401,
       "primary_language": "Python",
       "topics": [
         "agent-framework",
@@ -45280,7 +46256,7 @@
         "websocket"
       ],
       "created_at": "2025-12-19T12:23:15Z",
-      "pushed_at": "2026-11-27T00:02:23Z",
+      "pushed_at": "2026-12-01T13:55:55Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -45739,7 +46715,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:57.801466+00:00"
+      "scan_timestamp": "2026-12-01T14:39:48.004975+00:00"
     },
     {
       "name": "cursor-rules",
@@ -45765,7 +46741,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-11-30T06:33:03.506118+00:00"
+      "scan_timestamp": "2026-12-01T14:37:45.849860+00:00"
     },
     {
       "name": "awesome-multi-agent-papers",
@@ -45773,8 +46749,8 @@
       "html_url": "https://github.com/kyegomez/awesome-multi-agent-papers",
       "description": "A compilation of the best multi-agent papers",
       "default_branch": "main",
-      "stars": 1725,
-      "forks": 175,
+      "stars": 1726,
+      "forks": 176,
       "primary_language": "TeX",
       "topics": [
         "agents",
@@ -45794,7 +46770,7 @@
         "transformers-models"
       ],
       "created_at": "2024-02-21T19:45:57Z",
-      "pushed_at": "2026-11-29T17:26:46Z",
+      "pushed_at": "2026-11-30T16:59:04Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -45849,7 +46825,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:58.453182+00:00"
+      "scan_timestamp": "2026-12-01T14:39:48.703701+00:00"
     },
     {
       "name": "AutoGroq",
@@ -45857,7 +46833,7 @@
       "html_url": "https://github.com/jgravelle/AutoGroq",
       "description": "AutoGroq is a groundbreaking tool that revolutionizes the way users interact with Autogen™ and other AI assistants. By dynamically generating tailored teams of AI agents based on your project requirements, AutoGroq eliminates the need for manual configuration and allows you to tackle any question, problem, or project with ease and efficiency.",
       "default_branch": "main",
-      "stars": 1509,
+      "stars": 1507,
       "forks": 438,
       "primary_language": "Python",
       "topics": [
@@ -45912,7 +46888,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:02.825119+00:00"
+      "scan_timestamp": "2026-12-01T14:40:00.129329+00:00"
     },
     {
       "name": "agent-deck",
@@ -45920,8 +46896,8 @@
       "html_url": "https://github.com/asheshgoplani/agent-deck",
       "description": "Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.",
       "default_branch": "main",
-      "stars": 1335,
-      "forks": 240,
+      "stars": 1342,
+      "forks": 242,
       "primary_language": "Go",
       "topics": [
         "ai-agent",
@@ -45944,7 +46920,7 @@
         "tui"
       ],
       "created_at": "2025-12-03T17:08:12Z",
-      "pushed_at": "2026-11-30T06:03:30Z",
+      "pushed_at": "2026-12-01T14:10:00Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -46002,6 +46978,18 @@
             },
             {
               "type": "commit",
+              "match": "fix(ui): keep jump mode open across a rebuild that changes no hint target (#3373",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "fix(ui): wait for an open ask dialog before restarting (#3372)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
               "match": "fix(session): resume a conversation EnterWorktree moved into a worktree (Fixes #",
               "confidence": 0.98,
               "details": "Matched commit signature: \\bClaude Code\\b"
@@ -46049,7 +47037,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:10.611764+00:00"
+      "scan_timestamp": "2026-12-01T14:38:00.754720+00:00"
     },
     {
       "name": "Multi-Agent-CAD",
@@ -46057,7 +47045,7 @@
       "html_url": "https://github.com/Pan-Chera/Multi-Agent-CAD",
       "description": "MAC (Multi-Agent CAD): A decoupled multi-agent framework for text-to-CAD generation via constrained test-time compute",
       "default_branch": "main",
-      "stars": 1092,
+      "stars": 1095,
       "forks": 106,
       "primary_language": "Python",
       "topics": [
@@ -46130,39 +47118,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:11.733360+00:00"
-    },
-    {
-      "name": "aidermacs",
-      "full_name": "MatthewZMD/aidermacs",
-      "html_url": "https://github.com/MatthewZMD/aidermacs",
-      "description": "AI Pair Programming in Emacs with Aider",
-      "default_branch": "main",
-      "stars": 936,
-      "forks": 81,
-      "primary_language": "Emacs Lisp",
-      "topics": [
-        "ai",
-        "ai-programming",
-        "aider",
-        "chatgpt",
-        "claude",
-        "deepseek",
-        "emacs",
-        "llm"
-      ],
-      "created_at": "2025-02-11T07:58:52Z",
-      "pushed_at": "2026-11-20T06:51:10Z",
-      "is_ai_powered": false,
-      "detected_tools": [],
-      "agent_detection": {
-        "is_agent_project": false,
-        "confidence": 0.0,
-        "categories": [],
-        "frameworks": [],
-        "evidence": []
-      },
-      "scan_timestamp": "2026-11-30T06:33:12.324848+00:00"
+      "scan_timestamp": "2026-12-01T14:38:01.868639+00:00"
     },
     {
       "name": "gpt-with-taste",
@@ -46170,8 +47126,8 @@
       "html_url": "https://github.com/NB-Corp/gpt-with-taste",
       "description": "Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok Build, Kiki & 7 more harnesses.",
       "default_branch": "master",
-      "stars": 912,
-      "forks": 53,
+      "stars": 979,
+      "forks": 55,
       "primary_language": "JavaScript",
       "topics": [
         "agent-harness",
@@ -46214,7 +47170,39 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:04.249721+00:00"
+      "scan_timestamp": "2026-12-01T14:37:46.763389+00:00"
+    },
+    {
+      "name": "aidermacs",
+      "full_name": "MatthewZMD/aidermacs",
+      "html_url": "https://github.com/MatthewZMD/aidermacs",
+      "description": "AI Pair Programming in Emacs with Aider",
+      "default_branch": "main",
+      "stars": 936,
+      "forks": 81,
+      "primary_language": "Emacs Lisp",
+      "topics": [
+        "ai",
+        "ai-programming",
+        "aider",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "emacs",
+        "llm"
+      ],
+      "created_at": "2025-02-11T07:58:52Z",
+      "pushed_at": "2026-11-20T06:51:10Z",
+      "is_ai_powered": false,
+      "detected_tools": [],
+      "agent_detection": {
+        "is_agent_project": false,
+        "confidence": 0.0,
+        "categories": [],
+        "frameworks": [],
+        "evidence": []
+      },
+      "scan_timestamp": "2026-12-01T14:38:02.769837+00:00"
     },
     {
       "name": "Pane",
@@ -46222,7 +47210,7 @@
       "html_url": "https://github.com/greenfield-inc/Pane",
       "description": "Terminal-first, open-source AI agent manager for any CLI agent (agent agnostic), any OS (mac, windows, linux). The Open-Source Agentic Development Environment for running multiple coding agents in parallel. Run locally or self-host Remote Pane to manage agents from desktop or phone. Simplify multi-agent orchestration with the runpane CLI.",
       "default_branch": "main",
-      "stars": 698,
+      "stars": 704,
       "forks": 244,
       "primary_language": "TypeScript",
       "topics": [
@@ -46248,7 +47236,7 @@
         "worktree-manager"
       ],
       "created_at": "2026-02-27T01:34:13Z",
-      "pushed_at": "2026-11-29T18:20:23Z",
+      "pushed_at": "2026-12-01T13:27:03Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -46560,7 +47548,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:13.591102+00:00"
+      "scan_timestamp": "2026-12-01T14:38:06.963381+00:00"
     },
     {
       "name": "awesome-devtools",
@@ -46604,7 +47592,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-11-30T06:33:04.758573+00:00"
+      "scan_timestamp": "2026-12-01T14:37:47.385587+00:00"
     },
     {
       "name": "agent-skills-standard",
@@ -46612,7 +47600,7 @@
       "html_url": "https://github.com/HoangNguyen0403/agent-skills-standard",
       "description": "A collection of Agent Skills Standard and Best Practice for Programming Languages, Frameworks that help our AI Agent follow best practies on frameworks and programming laguages",
       "default_branch": "develop",
-      "stars": 597,
+      "stars": 598,
       "forks": 167,
       "primary_language": "TypeScript",
       "topics": [
@@ -46637,7 +47625,7 @@
         "typescript"
       ],
       "created_at": "2026-01-15T15:33:38Z",
-      "pushed_at": "2026-11-28T19:41:14Z",
+      "pushed_at": "2026-12-01T12:56:14Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -46900,6 +47888,12 @@
             {
               "type": "config",
               "match": ".claude/commands/publish-notes.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/commands/release-regression.md",
               "confidence": 0.98,
               "details": "Matched path pattern regex: ^\\.claude/"
             },
@@ -48321,6 +49315,36 @@
             },
             {
               "type": "config",
+              "match": ".claude/skills/common/common-firebase-push-setup",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-firebase-push-setup/LICENSE",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-firebase-push-setup/SKILL.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-firebase-push-setup/references",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-firebase-push-setup/references/setup.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
               "match": ".claude/skills/common/common-git-collaboration",
               "confidence": 0.98,
               "details": "Matched path pattern regex: ^\\.claude/"
@@ -48556,6 +49580,66 @@
             {
               "type": "config",
               "match": ".claude/skills/common/common-mobile-animation/references/implementation.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-mobile-store-provisioning",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-mobile-store-provisioning/LICENSE",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-mobile-store-provisioning/SKILL.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-mobile-store-provisioning/references",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-mobile-store-provisioning/references/setup.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-mobile-store-release",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-mobile-store-release/LICENSE",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-mobile-store-release/SKILL.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-mobile-store-release/references",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-mobile-store-release/references/setup.md",
               "confidence": 0.98,
               "details": "Matched path pattern regex: ^\\.claude/"
             },
@@ -48844,6 +49928,72 @@
             {
               "type": "config",
               "match": ".claude/skills/common/common-project-verification/references/maintenance.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/references/release-regression.md",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/scripts",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/scripts/reconcile",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/scripts/reconcile/capture.py",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/scripts/reconcile/catalog.py",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/scripts/reconcile/reconcile.py",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/scripts/reconcile/results.py",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/scripts/reconcile/test_capture.py",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/scripts/reconcile/test_catalog.py",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/scripts/reconcile/test_reconcile.py",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/common/common-project-verification/scripts/reconcile/test_results.py",
               "confidence": 0.98,
               "details": "Matched path pattern regex: ^\\.claude/"
             },
@@ -51852,7 +53002,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:33:05.997399+00:00"
+      "scan_timestamp": "2026-12-01T14:37:49.429844+00:00"
     },
     {
       "name": "milady",
@@ -52006,7 +53156,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:04.441524+00:00"
+      "scan_timestamp": "2026-12-01T14:40:03.569075+00:00"
     },
     {
       "name": "Phyzical_org",
@@ -52050,7 +53200,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:04.869951+00:00"
+      "scan_timestamp": "2026-12-01T14:40:04.898572+00:00"
     },
     {
       "name": "pancakeswap-fourmeme-sniper-bot",
@@ -52079,7 +53229,7 @@
         "x402"
       ],
       "created_at": "2026-11-26T22:52:51Z",
-      "pushed_at": "2026-11-30T05:18:40Z",
+      "pushed_at": "2026-12-01T12:02:53Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -52100,7 +53250,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:05.319724+00:00"
+      "scan_timestamp": "2026-12-01T14:40:06.410839+00:00"
     },
     {
       "name": "kuberna-labs",
@@ -52207,7 +53357,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:06.610409+00:00"
+      "scan_timestamp": "2026-12-01T14:40:07.997646+00:00"
     },
     {
       "name": "claimchain",
@@ -52279,7 +53429,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:07.251005+00:00"
+      "scan_timestamp": "2026-12-01T14:40:08.676254+00:00"
     },
     {
       "name": "ai-agent-terraform",
@@ -52334,7 +53484,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:07.880987+00:00"
+      "scan_timestamp": "2026-12-01T14:40:09.577868+00:00"
     },
     {
       "name": "mx-agent-kit",
@@ -52391,7 +53541,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-11-30T06:34:08.542656+00:00"
+      "scan_timestamp": "2026-12-01T14:40:11.335712+00:00"
     }
   ]
 }
