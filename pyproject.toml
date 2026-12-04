@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Automated scanner and analytics engine tracking AI coding tools and AI agent frameworks across GitHub repositories and profiles."
 readme = "README.md"
 authors = [
-    { name = "Git AI Tracer Maintainers" }
+    { name = "jmreddy2106" }
 ]
 requires-python = ">=3.10"
 dependencies = [

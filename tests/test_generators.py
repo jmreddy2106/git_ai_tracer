@@ -79,6 +79,12 @@ def test_generate_dashboard_html():
         html = generate_dashboard_html(summary, output_path=str(html_file))
         assert "<!DOCTYPE html>" in html
         assert "Git AI Tracer Dashboard" in html
+        assert "semantic-ui" in html
+        assert "theme-toggle-btn" in html
+        assert "filter-tool" in html
+        assert "filter-framework" in html
+        assert "filter-language" in html
+        assert "sort-by" in html
         assert "jmreddy2106" in html
         assert "ai-agent-service" in html
         assert html_file.exists()
