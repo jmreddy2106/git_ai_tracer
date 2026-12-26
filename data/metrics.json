@@ -1,22 +1,22 @@
 {
   "target_type": "ecosystem",
   "target_identifier": "Global Public GitHub",
-  "scan_timestamp": "2026-12-25T04:53:26.666117+00:00",
+  "scan_timestamp": "2026-12-26T04:50:58.064270+00:00",
   "total_repos_scanned": 80,
-  "ai_assisted_repos_count": 59,
+  "ai_assisted_repos_count": 58,
   "agent_repos_count": 71,
-  "ai_adoption_rate": 73.8,
+  "ai_adoption_rate": 72.5,
   "ecosystem_counts": {
-    "Claude Code": 163388,
-    "Cursor Rules": 921,
+    "Claude Code": 164849,
+    "Cursor Rules": 924,
     "Aider": 646,
-    "Cline / Roo Code": 1315,
-    "GitHub Copilot": 5529,
-    "Autonomous AI Agents": 61747,
-    "Model Context Protocol (MCP)": 62266,
-    "LangGraph Workflows": 23604,
-    "CrewAI Teams": 3156,
-    "AutoGen": 942,
+    "Cline / Roo Code": 1324,
+    "GitHub Copilot": 5542,
+    "Autonomous AI Agents": 62264,
+    "Model Context Protocol (MCP)": 63021,
+    "LangGraph Workflows": 23766,
+    "CrewAI Teams": 3170,
+    "AutoGen": 943,
     "ElizaOS": 215
   },
   "tool_counts": {
@@ -51,8 +51,8 @@
       "html_url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "default_branch": "main",
-      "stars": 510090,
-      "forks": 121340,
+      "stars": 510958,
+      "forks": 121447,
       "primary_language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -77,7 +77,7 @@
         "typescript"
       ],
       "created_at": "2026-04-14T00:51:32Z",
-      "pushed_at": "2026-12-25T04:51:25Z",
+      "pushed_at": "2026-12-26T04:48:38Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -87,31 +87,25 @@
           "evidence": [
             {
               "type": "commit",
-              "match": "test: remove tests that only exercise Node (#24183)",
+              "match": "test(mcp): close test resources with the shared helper (#24879)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "test: shorten Electron page observation setup (#24180)",
+              "match": "test(boundary): close test resources with the shared helper (#24878)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "test: consolidate Rizin executable identity checks (#24178)",
+              "match": "test(windows): share the sampling clock and worker (#24850)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "test: shorten normalized function comparison setup (#24176)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "test: share the Interface Builder bundle setup (#24175)",
+              "match": "test(ida): share the transport failure steps (#24876)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
@@ -318,6 +312,12 @@
           },
           {
             "type": "config",
+            "match": "tests/boundary/mcp/apiContractCancellationMcp.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "tests/boundary/mcp/apkSignatureViewsMcp.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -367,6 +367,12 @@
           {
             "type": "config",
             "match": "tests/boundary/mcp/artifactComparisonSourceSchema.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/artifactComparisonViewCancellationMcp.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -906,6 +912,12 @@
           },
           {
             "type": "config",
+            "match": "tests/boundary/mcp/evidenceColdExportCancellation.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "tests/boundary/mcp/evidenceExportCancellation.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -948,6 +960,12 @@
           },
           {
             "type": "config",
+            "match": "tests/boundary/mcp/evidenceResponseEncodingCancellation.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "tests/boundary/mcp/evidenceRetentionRecovery.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -955,6 +973,12 @@
           {
             "type": "config",
             "match": "tests/boundary/mcp/evidenceSecretScan.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/evidenceSnapshotCancellation.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -1764,6 +1788,12 @@
           },
           {
             "type": "config",
+            "match": "tests/boundary/mcp/netTraceMcp.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "tests/boundary/mcp/nodeSeaMcp.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -2238,7 +2268,19 @@
           },
           {
             "type": "config",
+            "match": "tests/boundary/mcp/solidityAbiPayloadMcpCli.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "tests/boundary/mcp/solidityMetadataMcpCli.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/soliditySourceMapMcpCli.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -2257,6 +2299,12 @@
           {
             "type": "config",
             "match": "tests/boundary/mcp/sourcePublicationRecovery.test.ts",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
+            "match": "tests/boundary/mcp/sourceToBundleViewCancellationMcp.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -2574,7 +2622,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:51:44.513700+00:00"
+      "scan_timestamp": "2026-12-26T04:49:05.946571+00:00"
     },
     {
       "name": "ECC",
@@ -2582,8 +2630,8 @@
       "html_url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "default_branch": "main",
-      "stars": 328272,
-      "forks": 47866,
+      "stars": 329062,
+      "forks": 47959,
       "primary_language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -3417,7 +3465,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:51:46.207064+00:00"
+      "scan_timestamp": "2026-12-26T04:49:08.269590+00:00"
     },
     {
       "name": "hermes-agent",
@@ -3425,8 +3473,8 @@
       "html_url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "default_branch": "main",
-      "stars": 276025,
-      "forks": 63307,
+      "stars": 276276,
+      "forks": 63415,
       "primary_language": "Python",
       "topics": [
         "ai",
@@ -3444,7 +3492,7 @@
         "openai"
       ],
       "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2026-12-25T04:51:21Z",
+      "pushed_at": "2026-12-26T04:43:00Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -4584,6 +4632,12 @@
           },
           {
             "type": "config",
+            "match": "tests/tools/mcp/test_mcp_lost_reply.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "tests/tools/mcp/test_mcp_multiplex_and_isolation.py",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -4728,6 +4782,12 @@
           },
           {
             "type": "config",
+            "match": "tools/mcp/lost_reply.py",
+            "confidence": 0.95,
+            "details": "MCP configuration detected in project files."
+          },
+          {
+            "type": "config",
             "match": "tools/mcp/manager.py",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -4794,7 +4854,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:51:48.841320+00:00"
+      "scan_timestamp": "2026-12-26T04:49:11.641883+00:00"
     },
     {
       "name": "ponytail",
@@ -4802,8 +4862,8 @@
       "html_url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "default_branch": "main",
-      "stars": 219386,
-      "forks": 12991,
+      "stars": 219789,
+      "forks": 13023,
       "primary_language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -4933,7 +4993,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:51:49.646605+00:00"
+      "scan_timestamp": "2026-12-26T04:49:12.841673+00:00"
     },
     {
       "name": "n8n",
@@ -4941,8 +5001,8 @@
       "html_url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "default_branch": "master",
-      "stars": 215443,
-      "forks": 61988,
+      "stars": 215565,
+      "forks": 61999,
       "primary_language": "TypeScript",
       "topics": [
         "ai",
@@ -4967,7 +5027,7 @@
         "workflow-automation"
       ],
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2026-12-25T04:34:38Z",
+      "pushed_at": "2026-12-26T02:36:33Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -5374,12 +5434,6 @@
             {
               "type": "commit",
               "match": "test: Add fault harness scenarios for worker drain and container stop fixes (#43",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "test: Add worker drain and stalled job scenarios to the fault harness (#43633)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
@@ -8098,7 +8152,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:39.905253+00:00"
+      "scan_timestamp": "2026-12-26T04:50:10.456249+00:00"
     },
     {
       "name": "orca",
@@ -8106,8 +8160,8 @@
       "html_url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "default_branch": "main",
-      "stars": 211448,
-      "forks": 13735,
+      "stars": 213724,
+      "forks": 13916,
       "primary_language": "TypeScript",
       "topics": [
         "ade",
@@ -8132,7 +8186,7 @@
         "yc-backed"
       ],
       "created_at": "2026-03-17T03:28:57Z",
-      "pushed_at": "2026-12-25T04:51:23Z",
+      "pushed_at": "2026-12-26T04:47:56Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -8154,13 +8208,7 @@
             },
             {
               "type": "commit",
-              "match": "fix(bots): open the current Home Chat from an item whose Home Chat was replaced ",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(native-chat): keep finished subagents and workflows reachable as \"N done\" (#",
+              "match": "fix(native-chat): reveal streamed Korean by word instead of by syllable (#83614)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
@@ -8204,6 +8252,12 @@
             {
               "type": "config",
               "match": "src/renderer/src/components/ui/activity-portal-container.tsx",
+              "confidence": 0.9,
+              "details": "Matched path pattern regex: components/ui/"
+            },
+            {
+              "type": "config",
+              "match": "src/renderer/src/components/ui/agent-input-overlay-dismissal.ts",
               "confidence": 0.9,
               "details": "Matched path pattern regex: components/ui/"
             },
@@ -8269,19 +8323,7 @@
             },
             {
               "type": "config",
-              "match": "src/renderer/src/components/ui/command-composed-filter.test.ts",
-              "confidence": 0.9,
-              "details": "Matched path pattern regex: components/ui/"
-            },
-            {
-              "type": "config",
               "match": "src/renderer/src/components/ui/command-composed-filter.ts",
-              "confidence": 0.9,
-              "details": "Matched path pattern regex: components/ui/"
-            },
-            {
-              "type": "config",
-              "match": "src/renderer/src/components/ui/command-input-name.test.tsx",
               "confidence": 0.9,
               "details": "Matched path pattern regex: components/ui/"
             },
@@ -8299,19 +8341,7 @@
             },
             {
               "type": "config",
-              "match": "src/renderer/src/components/ui/command-vim-keys.test.ts",
-              "confidence": 0.9,
-              "details": "Matched path pattern regex: components/ui/"
-            },
-            {
-              "type": "config",
               "match": "src/renderer/src/components/ui/command-vim-keys.ts",
-              "confidence": 0.9,
-              "details": "Matched path pattern regex: components/ui/"
-            },
-            {
-              "type": "config",
-              "match": "src/renderer/src/components/ui/command-vim-layout.test.tsx",
               "confidence": 0.9,
               "details": "Matched path pattern regex: components/ui/"
             },
@@ -8342,12 +8372,6 @@
             {
               "type": "config",
               "match": "src/renderer/src/components/ui/dialog-parts.tsx",
-              "confidence": 0.9,
-              "details": "Matched path pattern regex: components/ui/"
-            },
-            {
-              "type": "config",
-              "match": "src/renderer/src/components/ui/dialog.test.tsx",
               "confidence": 0.9,
               "details": "Matched path pattern regex: components/ui/"
             },
@@ -8641,19 +8665,7 @@
             },
             {
               "type": "config",
-              "match": "src/renderer/src/components/ui/tooltip.test.tsx",
-              "confidence": 0.9,
-              "details": "Matched path pattern regex: components/ui/"
-            },
-            {
-              "type": "config",
               "match": "src/renderer/src/components/ui/tooltip.tsx",
-              "confidence": 0.9,
-              "details": "Matched path pattern regex: components/ui/"
-            },
-            {
-              "type": "config",
-              "match": "src/renderer/src/components/ui/truncated-sidebar-label.test.ts",
               "confidence": 0.9,
               "details": "Matched path pattern regex: components/ui/"
             },
@@ -8790,12 +8802,6 @@
           },
           {
             "type": "config",
-            "match": "src/cli/mcp/mcp-list.test.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
             "match": "src/cli/mcp/mcp-list.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -8916,19 +8922,7 @@
           },
           {
             "type": "config",
-            "match": "src/renderer/src/components/settings/repository/mcp/mcp-inspection-error-copy.test.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
             "match": "src/renderer/src/components/settings/repository/mcp/mcp-inspection-error-copy.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
-            "match": "src/renderer/src/components/settings/repository/mcp/use-repo-mcp-configs.test.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
           },
@@ -8982,12 +8976,6 @@
           },
           {
             "type": "config",
-            "match": "src/shared/mcp/configuration/mcp-config.test.ts",
-            "confidence": 0.95,
-            "details": "MCP configuration detected in project files."
-          },
-          {
-            "type": "config",
             "match": "src/shared/mcp/configuration/mcp-config.ts",
             "confidence": 0.95,
             "details": "MCP configuration detected in project files."
@@ -9012,7 +9000,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:51:52.356369+00:00"
+      "scan_timestamp": "2026-12-26T04:49:16.424864+00:00"
     },
     {
       "name": "markitdown",
@@ -9020,8 +9008,8 @@
       "html_url": "https://github.com/microsoft/markitdown",
       "description": "Python tool for converting files and office documents to Markdown.",
       "default_branch": "main",
-      "stars": 204291,
-      "forks": 15706,
+      "stars": 204465,
+      "forks": 15729,
       "primary_language": "Python",
       "topics": [
         "autogen",
@@ -9054,7 +9042,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:11.812323+00:00"
+      "scan_timestamp": "2026-12-26T04:50:43.293111+00:00"
     },
     {
       "name": "ui-ux-pro-max-skill",
@@ -9062,8 +9050,8 @@
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "default_branch": "main",
-      "stars": 170413,
-      "forks": 17749,
+      "stars": 171965,
+      "forks": 17883,
       "primary_language": "Python",
       "topics": [
         "ai-skills",
@@ -9087,7 +9075,7 @@
         "windsurf-ai"
       ],
       "created_at": "2025-11-30T11:36:31Z",
-      "pushed_at": "2026-12-25T04:08:15Z",
+      "pushed_at": "2026-12-26T04:06:39Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -9812,6 +9800,12 @@
             {
               "type": "config",
               "match": ".claude/skills/design/scripts/tests/test_cip_render_html.py",
+              "confidence": 0.98,
+              "details": "Matched path pattern regex: ^\\.claude/"
+            },
+            {
+              "type": "config",
+              "match": ".claude/skills/design/scripts/tests/test_cip_render_html_escaping.py",
               "confidence": 0.98,
               "details": "Matched path pattern regex: ^\\.claude/"
             },
@@ -11170,12 +11164,6 @@
               "match": "stack/CLAUDE.md",
               "confidence": 0.98,
               "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "commit",
-              "match": "fix(threejs): subtract the canvas offset in pointer-to-NDC snippets (#722)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
           ]
         },
@@ -11207,7 +11195,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:51:53.776860+00:00"
+      "scan_timestamp": "2026-12-26T04:49:18.197144+00:00"
     },
     {
       "name": "graphify",
@@ -11215,8 +11203,8 @@
       "html_url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "default_branch": "v8",
-      "stars": 164726,
-      "forks": 15916,
+      "stars": 165007,
+      "forks": 15953,
       "primary_language": "Python",
       "topics": [
         "ai-agents",
@@ -11343,7 +11331,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:51:54.819999+00:00"
+      "scan_timestamp": "2026-12-26T04:49:19.535285+00:00"
     },
     {
       "name": "cc-switch",
@@ -11351,8 +11339,8 @@
       "html_url": "https://github.com/farion1231/cc-switch",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "default_branch": "main",
-      "stars": 163867,
-      "forks": 10616,
+      "stars": 164098,
+      "forks": 10628,
       "primary_language": "Rust",
       "topics": [
         "ai-tools",
@@ -11376,7 +11364,7 @@
         "wsl-support"
       ],
       "created_at": "2025-08-04T14:16:16Z",
-      "pushed_at": "2026-12-25T03:23:27Z",
+      "pushed_at": "2026-12-26T03:07:54Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -11392,7 +11380,13 @@
             },
             {
               "type": "commit",
-              "match": "fix(presets): switch OpenCode presets to the new endpoints (#10583)",
+              "match": "feat(presets): add DeepRouter as a basic sponsor",
+              "confidence": 0.98,
+              "details": "Matched commit signature: \\bClaude Code\\b"
+            },
+            {
+              "type": "commit",
+              "match": "fix(presets): raise Kimi For Coding to its 1M context window",
               "confidence": 0.98,
               "details": "Matched commit signature: \\bClaude Code\\b"
             }
@@ -11762,7 +11756,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:51:55.769940+00:00"
+      "scan_timestamp": "2026-12-26T04:49:20.696974+00:00"
     },
     {
       "name": "spec-kit",
@@ -11770,8 +11764,8 @@
       "html_url": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "default_branch": "main",
-      "stars": 156847,
-      "forks": 14053,
+      "stars": 156984,
+      "forks": 14066,
       "primary_language": "Python",
       "topics": [
         "ai",
@@ -11837,7 +11831,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-12-25T04:52:21.415282+00:00"
+      "scan_timestamp": "2026-12-26T04:49:50.758331+00:00"
     },
     {
       "name": "langchain",
@@ -11845,8 +11839,8 @@
       "html_url": "https://github.com/langchain-ai/langchain",
       "description": "The agent engineering platform.",
       "default_branch": "master",
-      "stars": 151163,
-      "forks": 25383,
+      "stars": 151191,
+      "forks": 25393,
       "primary_language": "Python",
       "topics": [
         "agents",
@@ -11871,7 +11865,7 @@
         "typescript"
       ],
       "created_at": "2022-10-17T02:58:36Z",
-      "pushed_at": "2026-12-24T19:35:27Z",
+      "pushed_at": "2026-12-25T08:09:30Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -12092,7 +12086,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:49.597068+00:00"
+      "scan_timestamp": "2026-12-26T04:50:20.760565+00:00"
     },
     {
       "name": "system-prompts-and-models-of-ai-tools",
@@ -12100,8 +12094,8 @@
       "html_url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "default_branch": "main",
-      "stars": 145281,
-      "forks": 34515,
+      "stars": 145285,
+      "forks": 34509,
       "primary_language": null,
       "topics": [
         "ai",
@@ -12136,7 +12130,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-12-25T04:52:22.015589+00:00"
+      "scan_timestamp": "2026-12-26T04:49:51.372684+00:00"
     },
     {
       "name": "Agent-Reach",
@@ -12144,8 +12138,8 @@
       "html_url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "default_branch": "main",
-      "stars": 123479,
-      "forks": 11236,
+      "stars": 123681,
+      "forks": 11266,
       "primary_language": "Python",
       "topics": [
         "agent-infrastructure",
@@ -12212,7 +12206,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:29.439200+00:00"
+      "scan_timestamp": "2026-12-26T04:49:58.749052+00:00"
     },
     {
       "name": "Scrapling",
@@ -12220,8 +12214,8 @@
       "html_url": "https://github.com/D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "default_branch": "main",
-      "stars": 110500,
-      "forks": 11671,
+      "stars": 110586,
+      "forks": 11676,
       "primary_language": "Python",
       "topics": [
         "ai",
@@ -12246,7 +12240,7 @@
         "xpath"
       ],
       "created_at": "2024-10-13T20:29:53Z",
-      "pushed_at": "2026-12-25T02:28:09Z",
+      "pushed_at": "2026-12-25T19:24:28Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -12267,7 +12261,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:41.159086+00:00"
+      "scan_timestamp": "2026-12-26T04:50:11.753303+00:00"
     },
     {
       "name": "gemini-cli",
@@ -12275,8 +12269,8 @@
       "html_url": "https://github.com/google-gemini/gemini-cli",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "default_branch": "main",
-      "stars": 110239,
-      "forks": 15210,
+      "stars": 110269,
+      "forks": 15216,
       "primary_language": "TypeScript",
       "topics": [
         "ai",
@@ -12538,7 +12532,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:42.618443+00:00"
+      "scan_timestamp": "2026-12-26T04:50:13.351867+00:00"
     },
     {
       "name": "OmniRoute",
@@ -12546,8 +12540,8 @@
       "html_url": "https://github.com/cheaper-inference/OmniRoute",
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "default_branch": "release/v3.8.57",
-      "stars": 96192,
-      "forks": 15407,
+      "stars": 96488,
+      "forks": 15447,
       "primary_language": "TypeScript",
       "topics": [
         "a2a",
@@ -12572,7 +12566,7 @@
         "token-saver"
       ],
       "created_at": "2026-02-13T12:38:31Z",
-      "pushed_at": "2026-12-25T03:21:45Z",
+      "pushed_at": "2026-12-26T04:44:49Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -13194,7 +13188,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:13.298209+00:00"
+      "scan_timestamp": "2026-12-26T04:49:41.170767+00:00"
     },
     {
       "name": "worldmonitor",
@@ -13202,8 +13196,8 @@
       "html_url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "default_branch": "main",
-      "stars": 96159,
-      "forks": 14730,
+      "stars": 96204,
+      "forks": 14736,
       "primary_language": "TypeScript",
       "topics": [
         "agent",
@@ -13221,23 +13215,9 @@
         "situation"
       ],
       "created_at": "2026-01-08T17:26:06Z",
-      "pushed_at": "2026-12-25T00:38:49Z",
+      "pushed_at": "2026-12-25T20:36:18Z",
       "is_ai_powered": true,
-      "detected_tools": [
-        {
-          "tool_name": "Cursor",
-          "category": "coding_assistant",
-          "confidence": 0.98,
-          "evidence": [
-            {
-              "type": "commit",
-              "match": "fix(panels): handle mouse events that target a Text node (#12882)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
-            }
-          ]
-        }
-      ],
+      "detected_tools": [],
       "agent_detection": {
         "is_agent_project": true,
         "confidence": 0.95,
@@ -13982,7 +13962,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:44.660550+00:00"
+      "scan_timestamp": "2026-12-26T04:50:15.446173+00:00"
     },
     {
       "name": "OpenMontage",
@@ -13990,8 +13970,8 @@
       "html_url": "https://github.com/OpenMontageInc/OpenMontage",
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
       "default_branch": "main",
-      "stars": 90912,
-      "forks": 12443,
+      "stars": 91090,
+      "forks": 12475,
       "primary_language": "Python",
       "topics": [
         "agent",
@@ -17303,7 +17283,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:23.299844+00:00"
+      "scan_timestamp": "2026-12-26T04:49:52.788356+00:00"
     },
     {
       "name": "career-ops",
@@ -17311,8 +17291,8 @@
       "html_url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "default_branch": "main",
-      "stars": 90515,
-      "forks": 16355,
+      "stars": 90675,
+      "forks": 16381,
       "primary_language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -17337,7 +17317,7 @@
         "resume"
       ],
       "created_at": "2026-04-04T18:21:18Z",
-      "pushed_at": "2026-12-24T19:29:32Z",
+      "pushed_at": "2026-12-26T01:34:35Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -17456,7 +17436,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:30.652273+00:00"
+      "scan_timestamp": "2026-12-26T04:50:00.159224+00:00"
     },
     {
       "name": "last30days-skill",
@@ -17464,8 +17444,8 @@
       "html_url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "default_branch": "main",
-      "stars": 87411,
-      "forks": 7780,
+      "stars": 87657,
+      "forks": 7794,
       "primary_language": "Python",
       "topics": [
         "agent-skills",
@@ -17490,7 +17470,7 @@
         "youtube"
       ],
       "created_at": "2026-01-23T20:37:37Z",
-      "pushed_at": "2026-12-24T06:27:57Z",
+      "pushed_at": "2026-12-25T06:28:21Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -17564,7 +17544,64 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:31.694412+00:00"
+      "scan_timestamp": "2026-12-26T04:50:01.310433+00:00"
+    },
+    {
+      "name": "ppt-master",
+      "full_name": "hugohe3/ppt-master",
+      "html_url": "https://github.com/hugohe3/ppt-master",
+      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "default_branch": "main",
+      "stars": 86918,
+      "forks": 6673,
+      "primary_language": "Python",
+      "topics": [
+        "ai-agent",
+        "aippt",
+        "office",
+        "powerpoint",
+        "powerpoint-generation",
+        "ppt",
+        "pptx",
+        "presentation",
+        "slide",
+        "slides"
+      ],
+      "created_at": "2025-12-10T06:54:33Z",
+      "pushed_at": "2026-12-25T16:21:04Z",
+      "is_ai_powered": true,
+      "detected_tools": [
+        {
+          "tool_name": "Claude Code",
+          "category": "coding_assistant",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "type": "config",
+              "match": "CLAUDE.md",
+              "confidence": 0.98,
+              "details": "Matched configuration marker: CLAUDE.md"
+            }
+          ]
+        }
+      ],
+      "agent_detection": {
+        "is_agent_project": true,
+        "confidence": 0.92,
+        "categories": [
+          "General Agent Framework"
+        ],
+        "frameworks": [],
+        "evidence": [
+          {
+            "type": "topic",
+            "match": "Topic: ai-agent",
+            "confidence": 0.92,
+            "details": "Explicit AI Agent GitHub topic: 'ai-agent'"
+          }
+        ]
+      },
+      "scan_timestamp": "2026-12-26T04:50:02.970790+00:00"
     },
     {
       "name": "deer-flow",
@@ -17572,8 +17609,8 @@
       "html_url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "default_branch": "main",
-      "stars": 86772,
-      "forks": 12378,
+      "stars": 86792,
+      "forks": 12385,
       "primary_language": "Python",
       "topics": [
         "agent",
@@ -17596,7 +17633,7 @@
         "typescript"
       ],
       "created_at": "2025-05-07T02:50:19Z",
-      "pushed_at": "2026-12-25T02:38:40Z",
+      "pushed_at": "2026-12-26T03:10:14Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -17621,6 +17658,12 @@
               "match": "frontend/CLAUDE.md",
               "confidence": 0.98,
               "details": "Matched configuration marker: CLAUDE.md"
+            },
+            {
+              "type": "commit",
+              "match": "feat(agents): share custom agents with OIDC groups (#9705)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
           ]
         },
@@ -18199,64 +18242,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:51.397922+00:00"
-    },
-    {
-      "name": "ppt-master",
-      "full_name": "hugohe3/ppt-master",
-      "html_url": "https://github.com/hugohe3/ppt-master",
-      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-      "default_branch": "main",
-      "stars": 86771,
-      "forks": 6664,
-      "primary_language": "Python",
-      "topics": [
-        "ai-agent",
-        "aippt",
-        "office",
-        "powerpoint",
-        "powerpoint-generation",
-        "ppt",
-        "pptx",
-        "presentation",
-        "slide",
-        "slides"
-      ],
-      "created_at": "2025-12-10T06:54:33Z",
-      "pushed_at": "2026-12-24T13:44:15Z",
-      "is_ai_powered": true,
-      "detected_tools": [
-        {
-          "tool_name": "Claude Code",
-          "category": "coding_assistant",
-          "confidence": 0.98,
-          "evidence": [
-            {
-              "type": "config",
-              "match": "CLAUDE.md",
-              "confidence": 0.98,
-              "details": "Matched configuration marker: CLAUDE.md"
-            }
-          ]
-        }
-      ],
-      "agent_detection": {
-        "is_agent_project": true,
-        "confidence": 0.92,
-        "categories": [
-          "General Agent Framework"
-        ],
-        "frameworks": [],
-        "evidence": [
-          {
-            "type": "topic",
-            "match": "Topic: ai-agent",
-            "confidence": 0.92,
-            "details": "Explicit AI Agent GitHub topic: 'ai-agent'"
-          }
-        ]
-      },
-      "scan_timestamp": "2026-12-25T04:52:33.062795+00:00"
+      "scan_timestamp": "2026-12-26T04:50:22.633670+00:00"
     },
     {
       "name": "ruflo",
@@ -18264,8 +18250,8 @@
       "html_url": "https://github.com/ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "default_branch": "main",
-      "stars": 85153,
-      "forks": 10002,
+      "stars": 85259,
+      "forks": 10009,
       "primary_language": "TypeScript",
       "topics": [
         "agent-memory",
@@ -18290,7 +18276,7 @@
         "vector-search"
       ],
       "created_at": "2025-06-02T21:24:20Z",
-      "pushed_at": "2026-12-24T07:24:19Z",
+      "pushed_at": "2026-12-25T11:20:59Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -28557,7 +28543,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:46.023124+00:00"
+      "scan_timestamp": "2026-12-26T04:50:17.011134+00:00"
     },
     {
       "name": "ai-agents-for-beginners",
@@ -28565,8 +28551,8 @@
       "html_url": "https://github.com/microsoft/ai-agents-for-beginners",
       "description": "18 Lessons to Get Started Building AI Agents",
       "default_branch": "main",
-      "stars": 84057,
-      "forks": 27527,
+      "stars": 84120,
+      "forks": 27549,
       "primary_language": "Jupyter Notebook",
       "topics": [
         "agentic-ai",
@@ -28676,7 +28662,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:13.349472+00:00"
+      "scan_timestamp": "2026-12-26T04:50:44.898479+00:00"
     },
     {
       "name": "learn-claude-code",
@@ -28684,7 +28670,7 @@
       "html_url": "https://github.com/shareAI-lab/learn-claude-code",
       "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
       "default_branch": "main",
-      "stars": 82005,
+      "stars": 82045,
       "forks": 13009,
       "primary_language": "Python",
       "topics": [
@@ -28745,7 +28731,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:34.254995+00:00"
+      "scan_timestamp": "2026-12-26T04:50:04.012118+00:00"
     },
     {
       "name": "daily_stock_analysis",
@@ -28753,8 +28739,8 @@
       "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "default_branch": "main",
-      "stars": 78724,
-      "forks": 60400,
+      "stars": 78753,
+      "forks": 60405,
       "primary_language": "Python",
       "topics": [
         "a-stock",
@@ -28774,7 +28760,7 @@
         "us-stock"
       ],
       "created_at": "2026-01-10T06:43:20Z",
-      "pushed_at": "2026-12-23T14:19:52Z",
+      "pushed_at": "2026-12-26T04:29:27Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -28862,7 +28848,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:35.577184+00:00"
+      "scan_timestamp": "2026-12-26T04:50:05.511634+00:00"
     },
     {
       "name": "dsh-Go",
@@ -28870,8 +28856,8 @@
       "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "default_branch": "main",
-      "stars": 75735,
-      "forks": 3123,
+      "stars": 78103,
+      "forks": 3252,
       "primary_language": "Dart",
       "topics": [
         "ai-agent",
@@ -28962,7 +28948,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:37.087080+00:00"
+      "scan_timestamp": "2026-12-26T04:50:07.125204+00:00"
     },
     {
       "name": "context7",
@@ -28970,8 +28956,8 @@
       "html_url": "https://github.com/upstash/context7",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "default_branch": "master",
-      "stars": 66925,
-      "forks": 3427,
+      "stars": 66968,
+      "forks": 3426,
       "primary_language": "TypeScript",
       "topics": [
         "llm",
@@ -28980,7 +28966,7 @@
         "vibe-coding"
       ],
       "created_at": "2025-03-26T23:40:39Z",
-      "pushed_at": "2026-12-24T21:28:42Z",
+      "pushed_at": "2026-12-25T16:15:26Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -29748,7 +29734,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:47.292167+00:00"
+      "scan_timestamp": "2026-12-26T04:50:18.295829+00:00"
     },
     {
       "name": "TrendRadar",
@@ -29756,8 +29742,8 @@
       "html_url": "https://github.com/sansan0/TrendRadar",
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
       "default_branch": "master",
-      "stars": 64770,
-      "forks": 25005,
+      "stars": 64799,
+      "forks": 25003,
       "primary_language": "TypeScript",
       "topics": [
         "ai",
@@ -29817,7 +29803,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:48.400815+00:00"
+      "scan_timestamp": "2026-12-26T04:50:19.403130+00:00"
     },
     {
       "name": "autogen",
@@ -29825,8 +29811,8 @@
       "html_url": "https://github.com/microsoft/autogen",
       "description": "A programming framework for agentic AI",
       "default_branch": "main",
-      "stars": 62037,
-      "forks": 9476,
+      "stars": 62038,
+      "forks": 9478,
       "primary_language": "Python",
       "topics": [
         "agentic",
@@ -30100,7 +30086,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:14.984469+00:00"
+      "scan_timestamp": "2026-12-26T04:50:46.648910+00:00"
     },
     {
       "name": "codebase-memory-mcp",
@@ -30108,8 +30094,8 @@
       "html_url": "https://github.com/DeusData/codebase-memory-mcp",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "default_branch": "main",
-      "stars": 50359,
-      "forks": 4185,
+      "stars": 50380,
+      "forks": 4192,
       "primary_language": "C",
       "topics": [
         "aider",
@@ -30134,7 +30120,7 @@
         "windsurf"
       ],
       "created_at": "2026-02-24T22:01:00Z",
-      "pushed_at": "2026-12-25T04:45:23Z",
+      "pushed_at": "2026-12-25T16:43:42Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -30582,7 +30568,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:03.158692+00:00"
+      "scan_timestamp": "2026-12-26T04:49:29.329245+00:00"
     },
     {
       "name": "langgraph",
@@ -30590,8 +30576,8 @@
       "html_url": "https://github.com/langchain-ai/langgraph",
       "description": "Build resilient agents.",
       "default_branch": "main",
-      "stars": 46764,
-      "forks": 8158,
+      "stars": 46811,
+      "forks": 8163,
       "primary_language": "Python",
       "topics": [
         "agents",
@@ -30614,7 +30600,7 @@
         "rag"
       ],
       "created_at": "2023-08-09T18:33:12Z",
-      "pushed_at": "2026-12-22T18:54:43Z",
+      "pushed_at": "2026-12-26T00:02:50Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -30675,7 +30661,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:53.067228+00:00"
+      "scan_timestamp": "2026-12-26T04:50:24.461207+00:00"
     },
     {
       "name": "context-mode",
@@ -30683,8 +30669,8 @@
       "html_url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "default_branch": "main",
-      "stars": 44362,
-      "forks": 2923,
+      "stars": 44517,
+      "forks": 2928,
       "primary_language": "JavaScript",
       "topics": [
         "antigravity",
@@ -30709,7 +30695,7 @@
         "zed-extension"
       ],
       "created_at": "2026-02-23T05:56:28Z",
-      "pushed_at": "2026-12-25T03:27:14Z",
+      "pushed_at": "2026-12-26T03:25:16Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -30743,37 +30729,43 @@
             },
             {
               "type": "commit",
-              "match": "docs(enforcement): step 5c compares a Windows launcher name as its tool (#1647)",
+              "match": "fix(setup): a host command that exits 127 is a missing host, SKIPPED with its li",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "fix(policy): Windows launcher names (mvn.cmd, gradlew.bat, curl.exe) are the sam",
+              "match": "test(setup): red for a host command that exits 127 being a FAIL (rolled back) in",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "test(policy): red for Windows launcher names of the build tools and curl (#1647)",
+              "match": "fix(doctor): D3 takes the server.mjs a host entry names when another bundle serv",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "test(e2e): the GP1 package golden lists .github, the Copilot CLI plugin manifest",
+              "match": "test(doctor): red for D3 calling a codex entry wrong when another bundle serves ",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "docs(install): Copilot CLI plugin route runs as copilot-cli (#1646)",
+              "match": "fix(project): keep each registered worktree root by its realpath, so Windows lis",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "fix(server): copilot-cli started in its plugin dir takes COPILOT_SESSION_CWD as ",
+              "match": "test(hooks): the hook fuzz lets a failed hook deny ctx_execute, ctx_batch and ct",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "test(e2e): the built hook and server apply the user's rules as Claude Code reads",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
@@ -30810,7 +30802,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:24.282767+00:00"
+      "scan_timestamp": "2026-12-26T04:49:53.828449+00:00"
     },
     {
       "name": "chatbox",
@@ -30818,8 +30810,8 @@
       "html_url": "https://github.com/chatboxai/chatbox",
       "description": "Powerful AI Client",
       "default_branch": "main",
-      "stars": 42858,
-      "forks": 4449,
+      "stars": 42861,
+      "forks": 4451,
       "primary_language": "TypeScript",
       "topics": [
         "assistant",
@@ -30836,7 +30828,7 @@
         "openai"
       ],
       "created_at": "2023-03-06T12:22:15Z",
-      "pushed_at": "2026-12-18T04:02:47Z",
+      "pushed_at": "2026-12-25T11:12:47Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -31214,7 +31206,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:25.382578+00:00"
+      "scan_timestamp": "2026-12-26T04:49:55.002868+00:00"
     },
     {
       "name": "CopilotKit",
@@ -31222,8 +31214,8 @@
       "html_url": "https://github.com/CopilotKit/CopilotKit",
       "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
       "default_branch": "main",
-      "stars": 39403,
-      "forks": 4928,
+      "stars": 39408,
+      "forks": 4929,
       "primary_language": "TypeScript",
       "topics": [
         "agent",
@@ -31248,7 +31240,7 @@
         "typescript"
       ],
       "created_at": "2023-06-19T04:08:31Z",
-      "pushed_at": "2026-12-23T19:28:06Z",
+      "pushed_at": "2026-12-26T03:15:17Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -31468,45 +31460,9 @@
             },
             {
               "type": "commit",
-              "match": "fix(runtime): keep the user's message when a start's state has no JSON",
+              "match": "chore(showcase): remove the Intelligence test runner (#8894)",
               "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "test(runtime): keep the runner's test servers on 127.0.0.1",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(runtime): give a run whose start has no JSON a start and an error",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(runtime): keep the event id when metadata has its own toJSON",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(runtime): end a run on an event without JSON in production too",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(runtime): keep a run going when its start is too big to store",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "fix(runtime): name a too big event also when Intelligence stalled",
-              "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+              "details": "Matched commit signature: \\bClaude Code\\b"
             }
           ]
         },
@@ -39165,7 +39121,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:28.665225+00:00"
+      "scan_timestamp": "2026-12-26T04:49:57.949583+00:00"
     },
     {
       "name": "9router",
@@ -39173,8 +39129,8 @@
       "html_url": "https://github.com/decolua/9router",
       "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
       "default_branch": "master",
-      "stars": 33660,
-      "forks": 6566,
+      "stars": 33682,
+      "forks": 6564,
       "primary_language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -39268,7 +39224,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:14.441031+00:00"
+      "scan_timestamp": "2026-12-26T04:49:42.539942+00:00"
     },
     {
       "name": "deepagents",
@@ -39276,8 +39232,8 @@
       "html_url": "https://github.com/langchain-ai/deepagents",
       "description": "The batteries-included agent harness.",
       "default_branch": "main",
-      "stars": 32235,
-      "forks": 4593,
+      "stars": 32251,
+      "forks": 4591,
       "primary_language": "Python",
       "topics": [
         "ai",
@@ -39290,7 +39246,7 @@
         "typescript"
       ],
       "created_at": "2025-07-27T23:07:53Z",
-      "pushed_at": "2026-12-24T22:05:47Z",
+      "pushed_at": "2026-12-26T04:37:37Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -39317,7 +39273,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:54.550152+00:00"
+      "scan_timestamp": "2026-12-26T04:50:26.004010+00:00"
     },
     {
       "name": "GenAI_Agents",
@@ -39325,8 +39281,8 @@
       "html_url": "https://github.com/NirDiamant/GenAI_Agents",
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
       "default_branch": "main",
-      "stars": 25389,
-      "forks": 4237,
+      "stars": 25393,
+      "forks": 4234,
       "primary_language": "Jupyter Notebook",
       "topics": [
         "agentic-ai",
@@ -39496,7 +39452,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:55.408511+00:00"
+      "scan_timestamp": "2026-12-26T04:50:26.848526+00:00"
     },
     {
       "name": "Decepticon",
@@ -39504,8 +39460,8 @@
       "html_url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "default_branch": "main",
-      "stars": 23664,
-      "forks": 4032,
+      "stars": 24022,
+      "forks": 4096,
       "primary_language": "Python",
       "topics": [
         "agent",
@@ -39523,25 +39479,61 @@
         "pentesting"
       ],
       "created_at": "2025-06-06T12:55:02Z",
-      "pushed_at": "2026-12-25T04:49:13Z",
+      "pushed_at": "2026-12-26T04:46:48Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
-          "tool_name": "Claude Code",
+          "tool_name": "Cursor",
           "category": "coding_assistant",
           "confidence": 0.98,
           "evidence": [
             {
               "type": "commit",
-              "match": "fix(runtime): keep EventLog writes inside the engagement workspace (#1802)",
+              "match": "fix(models): assign MiniMax LOW to MiniMax-M2.7-highspeed (#1903)",
               "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
             },
             {
               "type": "commit",
-              "match": "fix(plugins): fail closed when the bundle allowlist is empty (#1801)",
+              "match": "fix(quantum): warn from remaining graph supersteps before hard stop (#1908)",
               "confidence": 0.98,
-              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
+            },
+            {
+              "type": "commit",
+              "match": "test(goal): add a fail-closed GOAL.md self-check (#1905)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
+            },
+            {
+              "type": "commit",
+              "match": "feat(quantum): bind the per-run proxy key on model calls (#1897)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
+            },
+            {
+              "type": "commit",
+              "match": "docs(verification): record checkpoint preservation and resume support (#1907)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
+            },
+            {
+              "type": "commit",
+              "match": "test(quantum): seed attested graph close after unfinished after_model (#1901)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
+            },
+            {
+              "type": "commit",
+              "match": "fix(quantum): close search_exhausted after a current candidate attestation (#189",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
+            },
+            {
+              "type": "commit",
+              "match": "fix(quantum): keep unfinished search from closing after the model (#1894)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Cursor"
             }
           ]
         }
@@ -39582,7 +39574,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:57.070900+00:00"
+      "scan_timestamp": "2026-12-26T04:50:28.440550+00:00"
     },
     {
       "name": "agency-agents-zh",
@@ -39590,7 +39582,7 @@
       "html_url": "https://github.com/jnMetaCode/agency-agents-zh",
       "description": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。",
       "default_branch": "main",
-      "stars": 22937,
+      "stars": 22952,
       "forks": 3637,
       "primary_language": "Shell",
       "topics": [
@@ -39615,7 +39607,7 @@
         "workflow"
       ],
       "created_at": "2026-03-06T11:11:51Z",
-      "pushed_at": "2026-12-25T02:58:24Z",
+      "pushed_at": "2026-12-25T14:54:02Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -39672,7 +39664,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:51:56.716098+00:00"
+      "scan_timestamp": "2026-12-26T04:49:22.011744+00:00"
     },
     {
       "name": "agents-towards-production",
@@ -39680,8 +39672,8 @@
       "html_url": "https://github.com/NirDiamant/agents-towards-production",
       "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
       "default_branch": "main",
-      "stars": 22177,
-      "forks": 2916,
+      "stars": 22181,
+      "forks": 2914,
       "primary_language": "Jupyter Notebook",
       "topics": [
         "agent",
@@ -39813,7 +39805,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:58.639834+00:00"
+      "scan_timestamp": "2026-12-26T04:50:29.570530+00:00"
     },
     {
       "name": "eliza",
@@ -39821,8 +39813,8 @@
       "html_url": "https://github.com/elizaOS/eliza",
       "description": "Open source agentic operating system",
       "default_branch": "develop",
-      "stars": 20009,
-      "forks": 5912,
+      "stars": 20011,
+      "forks": 5916,
       "primary_language": "TypeScript",
       "topics": [
         "agent",
@@ -39842,7 +39834,7 @@
         "telegram"
       ],
       "created_at": "2024-07-09T07:55:40Z",
-      "pushed_at": "2026-12-25T02:29:39Z",
+      "pushed_at": "2026-12-26T02:40:03Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -39896,7 +39888,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:19.622760+00:00"
+      "scan_timestamp": "2026-12-26T04:50:51.029162+00:00"
     },
     {
       "name": "ai-pdf-chatbot-langchain",
@@ -40256,7 +40248,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:59.673811+00:00"
+      "scan_timestamp": "2026-12-26T04:50:30.599384+00:00"
     },
     {
       "name": "AgentGuide",
@@ -40264,8 +40256,8 @@
       "html_url": "https://github.com/adongwanai/AgentGuide",
       "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
       "default_branch": "main",
-      "stars": 13038,
-      "forks": 1232,
+      "stars": 13054,
+      "forks": 1233,
       "primary_language": "MDX",
       "topics": [
         "agentic-rl",
@@ -40332,7 +40324,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:00.887365+00:00"
+      "scan_timestamp": "2026-12-26T04:50:31.873317+00:00"
     },
     {
       "name": "magentic-ui",
@@ -40340,8 +40332,8 @@
       "html_url": "https://github.com/microsoft/magentic-ui",
       "description": "MagenticLite is an experimental agent that works across the browser and local file system",
       "default_branch": "main",
-      "stars": 10143,
-      "forks": 1020,
+      "stars": 10144,
+      "forks": 1019,
       "primary_language": "Python",
       "topics": [
         "agents",
@@ -40465,7 +40457,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:16.176508+00:00"
+      "scan_timestamp": "2026-12-26T04:50:47.927230+00:00"
     },
     {
       "name": "crewAI-examples",
@@ -40473,7 +40465,7 @@
       "html_url": "https://github.com/crewAIInc/crewAI-examples",
       "description": "A collection of examples that show how to use CrewAI framework to automate workflows.",
       "default_branch": "main",
-      "stars": 6171,
+      "stars": 6170,
       "forks": 2223,
       "primary_language": "Jupyter Notebook",
       "topics": [
@@ -40524,7 +40516,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:02.305228+00:00"
+      "scan_timestamp": "2026-12-26T04:50:33.364729+00:00"
     },
     {
       "name": "agentops",
@@ -40532,7 +40524,7 @@
       "html_url": "https://github.com/AgentOps-AI/agentops",
       "description": "Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI Agents SDK, Langchain, Autogen, AG2, and CamelAI",
       "default_branch": "main",
-      "stars": 6042,
+      "stars": 6041,
       "forks": 674,
       "primary_language": "Python",
       "topics": [
@@ -41254,7 +41246,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:04.099192+00:00"
+      "scan_timestamp": "2026-12-26T04:50:35.238708+00:00"
     },
     {
       "name": "costrict",
@@ -41262,7 +41254,7 @@
       "html_url": "https://github.com/zgsm-ai/costrict",
       "description": "Costrict - strict AI coder for enterprises, quality first, including AI Agent, AI CodeReview, AI Completion. ",
       "default_branch": "main",
-      "stars": 4472,
+      "stars": 4471,
       "forks": 201,
       "primary_language": "TypeScript",
       "topics": [
@@ -42432,7 +42424,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:15.716571+00:00"
+      "scan_timestamp": "2026-12-26T04:49:44.160923+00:00"
     },
     {
       "name": "Agent2API",
@@ -42440,8 +42432,8 @@
       "html_url": "https://github.com/aimod-cc/Agent2API",
       "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
       "default_branch": "main",
-      "stars": 4120,
-      "forks": 1102,
+      "stars": 4141,
+      "forks": 1106,
       "primary_language": "Rust",
       "topics": [
         "accio",
@@ -42479,7 +42471,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-12-25T04:52:16.904465+00:00"
+      "scan_timestamp": "2026-12-26T04:49:45.628675+00:00"
     },
     {
       "name": "atmosphere",
@@ -42513,7 +42505,7 @@
         "websocket"
       ],
       "created_at": "2010-06-30T14:26:23Z",
-      "pushed_at": "2026-12-21T20:22:03Z",
+      "pushed_at": "2026-12-25T07:06:20Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -43707,7 +43699,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:05.731375+00:00"
+      "scan_timestamp": "2026-12-26T04:50:36.982221+00:00"
     },
     {
       "name": "awesome-cursor-rules-mdc",
@@ -43726,9 +43718,64 @@
         "mdc"
       ],
       "created_at": "2025-02-17T11:23:04Z",
-      "pushed_at": "2026-12-23T16:54:46Z",
+      "pushed_at": "2026-12-25T21:04:53Z",
       "is_ai_powered": true,
       "detected_tools": [
+        {
+          "tool_name": "Claude Code",
+          "category": "coding_assistant",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "type": "commit",
+              "match": "Require Python 3.11 and fix official skill links",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "README: add our skills and reviewed community skills",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "Change license from CC0 to MIT",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "Add seven agent skills with tested examples",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "README: link to official agent skills",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "Require Python 3.10+ and refresh dependencies",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "README: document contribution scope and correct generator defaults",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            },
+            {
+              "type": "commit",
+              "match": "Add Quarkus framework rules (#19)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
+            }
+          ]
+        },
         {
           "tool_name": "Cursor",
           "category": "coding_assistant",
@@ -43756,7 +43803,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-12-25T04:51:57.655071+00:00"
+      "scan_timestamp": "2026-12-26T04:49:23.086587+00:00"
     },
     {
       "name": "agent-rules-books",
@@ -43764,7 +43811,7 @@
       "html_url": "https://github.com/ciembor/agent-rules-books",
       "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
       "default_branch": "main",
-      "stars": 3566,
+      "stars": 3572,
       "forks": 624,
       "primary_language": null,
       "topics": [
@@ -43814,7 +43861,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:51:58.324015+00:00"
+      "scan_timestamp": "2026-12-26T04:49:23.791472+00:00"
     },
     {
       "name": "WindsurfAPI",
@@ -43822,7 +43869,7 @@
       "html_url": "https://github.com/dwgx/WindsurfAPI",
       "description": "Turn Windsurf / Devin Desktop's 100+ AI models (Claude, GPT, Gemini, DeepSeek, Kimi, GLM, SWE) into OpenAI-, Anthropic- & Gemini-compatible APIs. Zero-dependency self-hosted reverse proxy for Claude Code, Cline & Cursor. 把 Windsurf/Devin 云端 100+ 模型变成三套兼容 API。",
       "default_branch": "master",
-      "stars": 3160,
+      "stars": 3159,
       "forks": 623,
       "primary_language": "JavaScript",
       "topics": [
@@ -43848,7 +43895,7 @@
         "windsurf"
       ],
       "created_at": "2026-04-09T09:42:05Z",
-      "pushed_at": "2026-12-24T08:27:11Z",
+      "pushed_at": "2026-12-25T08:43:41Z",
       "is_ai_powered": false,
       "detected_tools": [],
       "agent_detection": {
@@ -43858,7 +43905,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-12-25T04:52:17.872492+00:00"
+      "scan_timestamp": "2026-12-26T04:49:46.811674+00:00"
     },
     {
       "name": "ruler",
@@ -43866,7 +43913,7 @@
       "html_url": "https://github.com/intellectronica/ruler",
       "description": "Ruler — apply the same rules to all coding agents",
       "default_branch": "main",
-      "stars": 3028,
+      "stars": 3029,
       "forks": 175,
       "primary_language": "TypeScript",
       "topics": [
@@ -43984,7 +44031,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:04.101816+00:00"
+      "scan_timestamp": "2026-12-26T04:49:30.376266+00:00"
     },
     {
       "name": "jcodemunch-mcp",
@@ -43992,8 +44039,8 @@
       "html_url": "https://github.com/jgravelle/jcodemunch-mcp",
       "description": "Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. Works with Claude Code, Cursor, Codex and any MCP client. Free for non-commercial use; commercial use needs a one-time license.",
       "default_branch": "main",
-      "stars": 2924,
-      "forks": 380,
+      "stars": 2926,
+      "forks": 379,
       "primary_language": "Python",
       "topics": [
         "ai-coding",
@@ -44018,7 +44065,7 @@
         "windsurf"
       ],
       "created_at": "2026-02-09T01:58:27Z",
-      "pushed_at": "2026-12-24T06:41:58Z",
+      "pushed_at": "2026-12-26T03:15:50Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -44360,7 +44407,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:19.291943+00:00"
+      "scan_timestamp": "2026-12-26T04:49:48.435055+00:00"
     },
     {
       "name": "AIWriteX",
@@ -44368,7 +44415,7 @@
       "html_url": "https://github.com/iniwap/AIWriteX",
       "description": "AIWriteX - 微信公众号全自动AI工具：全网热搜舆情聚合+趋势分析+爆款选题+文章采集+一键生成排版发布 | AI自动配图 | 去AI味、过朱雀检测 | 支持小红书/百家号/头条等多平台 | 洗稿润色支持多账号 | 专家赛道 | 小绿书贴图 | 短视频文案 | 手机控制 | 小说连载 | 短剧剧本 | 爆文10w+神器",
       "default_branch": "main",
-      "stars": 2483,
+      "stars": 2487,
       "forks": 453,
       "primary_language": "Python",
       "topics": [
@@ -44394,7 +44441,7 @@
         "xiaohongshu"
       ],
       "created_at": "2025-04-02T07:28:12Z",
-      "pushed_at": "2026-12-14T12:51:15Z",
+      "pushed_at": "2026-12-25T12:28:52Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -44428,7 +44475,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:06.759957+00:00"
+      "scan_timestamp": "2026-12-26T04:50:38.058876+00:00"
     },
     {
       "name": "meridian",
@@ -44436,7 +44483,7 @@
       "html_url": "https://github.com/rynfar/meridian",
       "description": "Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, usage dashboard and Mac app. Antigravity preview available in 1.74.0.",
       "default_branch": "main",
-      "stars": 2241,
+      "stars": 2242,
       "forks": 265,
       "primary_language": "TypeScript",
       "topics": [
@@ -44513,7 +44560,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:05.353111+00:00"
+      "scan_timestamp": "2026-12-26T04:49:31.973580+00:00"
     },
     {
       "name": "mcp-memory-service",
@@ -44521,8 +44568,8 @@
       "html_url": "https://github.com/doobidoo/mcp-memory-service",
       "description": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
       "default_branch": "main",
-      "stars": 2235,
-      "forks": 473,
+      "stars": 2238,
+      "forks": 478,
       "primary_language": "Python",
       "topics": [
         "agent-memory",
@@ -44547,7 +44594,7 @@
         "vector-storage"
       ],
       "created_at": "2024-12-26T10:15:44Z",
-      "pushed_at": "2026-12-25T03:04:23Z",
+      "pushed_at": "2026-12-25T16:40:19Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -44836,6 +44883,12 @@
               "match": "scripts/.claude/settings.local.json",
               "confidence": 0.98,
               "details": "Matched path pattern regex: /\\.claude/"
+            },
+            {
+              "type": "commit",
+              "match": "fix(storage): ignore letter case in memory_search tag filters (#2382)",
+              "confidence": 0.98,
+              "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             }
           ]
         }
@@ -44912,7 +44965,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:08.209645+00:00"
+      "scan_timestamp": "2026-12-26T04:50:39.622736+00:00"
     },
     {
       "name": "DevDocs",
@@ -45143,7 +45196,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:20.536686+00:00"
+      "scan_timestamp": "2026-12-26T04:49:49.794911+00:00"
     },
     {
       "name": "full-stack-ai-agent-template",
@@ -45151,8 +45204,8 @@
       "html_url": "https://github.com/vstorm-co/full-stack-ai-agent-template",
       "description": "Full-stack AI app generator — FastAPI + Next.js with AI Agents, RAG, streaming, auth, and 20+ integrations out of the box.",
       "default_branch": "main",
-      "stars": 2046,
-      "forks": 416,
+      "stars": 2048,
+      "forks": 417,
       "primary_language": "Python",
       "topics": [
         "agent-framework",
@@ -45636,7 +45689,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:09.786822+00:00"
+      "scan_timestamp": "2026-12-26T04:50:41.109277+00:00"
     },
     {
       "name": "cursor-rules",
@@ -45662,7 +45715,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-12-25T04:51:59.087193+00:00"
+      "scan_timestamp": "2026-12-26T04:49:24.595132+00:00"
     },
     {
       "name": "pandaprobe",
@@ -45670,8 +45723,8 @@
       "html_url": "https://github.com/chirpz-ai/pandaprobe",
       "description": "open source agent engineering platform: traces, evals, and metrics to debug and improve your AI agents. Integrates with LangGraph, CrewAI, Claude Agent SDK, and more. ",
       "default_branch": "main",
-      "stars": 1837,
-      "forks": 327,
+      "stars": 1861,
+      "forks": 328,
       "primary_language": "Python",
       "topics": [
         "agent-engineering",
@@ -45823,7 +45876,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:10.885768+00:00"
+      "scan_timestamp": "2026-12-26T04:50:42.307573+00:00"
     },
     {
       "name": "awesome-multi-agent-papers",
@@ -45921,7 +45974,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:16.945233+00:00"
+      "scan_timestamp": "2026-12-26T04:50:48.634343+00:00"
     },
     {
       "name": "AutoGroq",
@@ -45984,7 +46037,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:17.937783+00:00"
+      "scan_timestamp": "2026-12-26T04:50:49.534154+00:00"
     },
     {
       "name": "agent-deck",
@@ -45992,8 +46045,8 @@
       "html_url": "https://github.com/asheshgoplani/agent-deck",
       "description": "Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.",
       "default_branch": "main",
-      "stars": 1454,
-      "forks": 273,
+      "stars": 1457,
+      "forks": 275,
       "primary_language": "Go",
       "topics": [
         "ai-agent",
@@ -46016,7 +46069,7 @@
         "tui"
       ],
       "created_at": "2025-12-03T17:08:12Z",
-      "pushed_at": "2026-12-25T03:46:19Z",
+      "pushed_at": "2026-12-26T04:34:32Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -46071,12 +46124,6 @@
               "match": "internal/watcher/assets/watcher-templates/CLAUDE.md",
               "confidence": 0.98,
               "details": "Matched configuration marker: CLAUDE.md"
-            },
-            {
-              "type": "commit",
-              "match": "fix(remote): switch the model of remote sessions and accept Claude 2.1.355 (#376",
-              "confidence": 0.98,
-              "details": "Matched commit signature: \\bClaude Code\\b"
             }
           ]
         }
@@ -46121,7 +46168,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:06.661275+00:00"
+      "scan_timestamp": "2026-12-26T04:49:33.676245+00:00"
     },
     {
       "name": "gpt-with-taste",
@@ -46129,7 +46176,7 @@
       "html_url": "https://github.com/NB-Corp/gpt-with-taste",
       "description": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.",
       "default_branch": "master",
-      "stars": 1193,
+      "stars": 1195,
       "forks": 60,
       "primary_language": "JavaScript",
       "topics": [
@@ -46174,7 +46221,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:00.133548+00:00"
+      "scan_timestamp": "2026-12-26T04:49:25.857301+00:00"
     },
     {
       "name": "Multi-Agent-CAD",
@@ -46182,8 +46229,8 @@
       "html_url": "https://github.com/Pan-Chera/Multi-Agent-CAD",
       "description": "MAC (Multi-Agent CAD): A decoupled multi-agent framework for text-to-CAD generation via constrained test-time compute",
       "default_branch": "main",
-      "stars": 1124,
-      "forks": 107,
+      "stars": 1127,
+      "forks": 108,
       "primary_language": "Python",
       "topics": [
         "3d-modeling",
@@ -46255,7 +46302,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:08.256309+00:00"
+      "scan_timestamp": "2026-12-26T04:49:35.067466+00:00"
     },
     {
       "name": "aidermacs",
@@ -46287,7 +46334,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-12-25T04:52:08.967234+00:00"
+      "scan_timestamp": "2026-12-26T04:49:35.807530+00:00"
     },
     {
       "name": "Pane",
@@ -46321,7 +46368,7 @@
         "worktree-manager"
       ],
       "created_at": "2026-02-27T01:34:13Z",
-      "pushed_at": "2026-12-25T04:41:47Z",
+      "pushed_at": "2026-12-26T04:48:36Z",
       "is_ai_powered": true,
       "detected_tools": [
         {
@@ -46379,45 +46426,39 @@
             },
             {
               "type": "commit",
-              "match": "Dictate keeps your words for the agent they were meant for (#2255)",
+              "match": "Phone: read the Session list without every Session's activity log (#2358)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "Delete project stops the agents first, and says what it deletes and what it keep",
+              "match": "Electron tests stop sleeping 8 seconds after every launch (#2352)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "Stash Pop takes the newest stash made on this Pane's branch (#2250)",
+              "match": "Merge main into the 49 changes, again",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "Read a background Pane's git status when its agent ends a turn (#2251)",
+              "match": "Session Groups on the unfolded iPhone Duo (#2394)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "Merge to Main: keep teammates' commits out, and lose no work when a merge stops ",
+              "match": "Phone: send a waiting message now (#2365)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
             },
             {
               "type": "commit",
-              "match": "Fix seven everyday problems: lost text, dead menu items, stale previews, paused ",
+              "match": "Main tests: start a worker per file, not one per core (#2355)",
               "confidence": 0.98,
               "details": "Matched commit signature: Co-authored-by:\\s*Claude"
-            },
-            {
-              "type": "commit",
-              "match": "Deliver replies while Claude Code runs a background watch (#2135)",
-              "confidence": 0.98,
-              "details": "Matched commit signature: \\bClaude Code\\b"
             }
           ]
         },
@@ -46681,7 +46722,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:10.390104+00:00"
+      "scan_timestamp": "2026-12-26T04:49:37.589879+00:00"
     },
     {
       "name": "unprompted",
@@ -46689,7 +46730,7 @@
       "html_url": "https://github.com/mocasus/unprompted",
       "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
       "default_branch": "main",
-      "stars": 746,
+      "stars": 748,
       "forks": 36,
       "primary_language": "JavaScript",
       "topics": [
@@ -46788,7 +46829,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:52:01.087110+00:00"
+      "scan_timestamp": "2026-12-26T04:49:26.958226+00:00"
     },
     {
       "name": "awesome-devtools",
@@ -46797,7 +46838,7 @@
       "description": "A curated list of awesome developer tools and services — from cloud platforms and IDEs to AI-powered coding assistants and productivity utilities.",
       "default_branch": "main",
       "stars": 699,
-      "forks": 485,
+      "forks": 484,
       "primary_language": null,
       "topics": [
         "alternatives",
@@ -46832,7 +46873,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-12-25T04:52:01.768181+00:00"
+      "scan_timestamp": "2026-12-26T04:49:27.713847+00:00"
     },
     {
       "name": "aider.el",
@@ -46882,7 +46923,7 @@
         "frameworks": [],
         "evidence": []
       },
-      "scan_timestamp": "2026-12-25T04:52:11.057725+00:00"
+      "scan_timestamp": "2026-12-26T04:49:38.443080+00:00"
     },
     {
       "name": "milady",
@@ -47036,7 +47077,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:20.764971+00:00"
+      "scan_timestamp": "2026-12-26T04:50:52.287802+00:00"
     },
     {
       "name": "Phyzical_org",
@@ -47080,7 +47121,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:21.422834+00:00"
+      "scan_timestamp": "2026-12-26T04:50:52.995552+00:00"
     },
     {
       "name": "pancakeswap-fourmeme-sniper-bot",
@@ -47109,7 +47150,7 @@
         "x402"
       ],
       "created_at": "2026-11-26T22:52:51Z",
-      "pushed_at": "2026-12-24T23:57:07Z",
+      "pushed_at": "2026-12-25T23:43:56Z",
       "is_ai_powered": true,
       "detected_tools": [],
       "agent_detection": {
@@ -47130,7 +47171,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:22.141273+00:00"
+      "scan_timestamp": "2026-12-26T04:50:53.705037+00:00"
     },
     {
       "name": "kuberna-labs",
@@ -47237,7 +47278,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:23.430549+00:00"
+      "scan_timestamp": "2026-12-26T04:50:54.859006+00:00"
     },
     {
       "name": "claimchain",
@@ -47309,7 +47350,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:24.225437+00:00"
+      "scan_timestamp": "2026-12-26T04:50:55.633697+00:00"
     },
     {
       "name": "alpha",
@@ -47415,7 +47456,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:25.905241+00:00"
+      "scan_timestamp": "2026-12-26T04:50:57.298065+00:00"
     },
     {
       "name": "ai-agent-terraform",
@@ -47470,7 +47511,7 @@
           }
         ]
       },
-      "scan_timestamp": "2026-12-25T04:53:26.663797+00:00"
+      "scan_timestamp": "2026-12-26T04:50:58.062522+00:00"
     }
   ]
 }

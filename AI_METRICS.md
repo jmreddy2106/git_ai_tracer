@@ -1,6 +1,6 @@
 # 🤖 Git AI Tracer Report: `Global Public GitHub`
 
-*Last updated: 2026-12-25T04:53:26.666117+00:00 UTC*
+*Last updated: 2026-12-26T04:50:58.064270+00:00 UTC*
 
 ## 📊 Overview Badges
 
@@ -17,15 +17,15 @@
 
 | Category / Technology | Total Public Repositories | Type |
 | :--- | :---: | :--- |
-| **Claude Code** | **163,388** | AI Coding Assistant |
-| **Model Context Protocol (MCP)** | **62,266** | AI Agent Ecosystem |
-| **Autonomous AI Agents** | **61,747** | AI Agent Ecosystem |
-| **LangGraph Workflows** | **23,604** | AI Agent Ecosystem |
-| **GitHub Copilot** | **5,529** | AI Coding Assistant |
-| **CrewAI Teams** | **3,156** | AI Agent Ecosystem |
-| **Cline / Roo Code** | **1,315** | AI Coding Assistant |
-| **AutoGen** | **942** | AI Agent Ecosystem |
-| **Cursor Rules** | **921** | AI Coding Assistant |
+| **Claude Code** | **164,849** | AI Coding Assistant |
+| **Model Context Protocol (MCP)** | **63,021** | AI Agent Ecosystem |
+| **Autonomous AI Agents** | **62,264** | AI Agent Ecosystem |
+| **LangGraph Workflows** | **23,766** | AI Agent Ecosystem |
+| **GitHub Copilot** | **5,542** | AI Coding Assistant |
+| **CrewAI Teams** | **3,170** | AI Agent Ecosystem |
+| **Cline / Roo Code** | **1,324** | AI Coding Assistant |
+| **AutoGen** | **943** | AI Agent Ecosystem |
+| **Cursor Rules** | **924** | AI Coding Assistant |
 | **Aider** | **646** | AI Coding Assistant |
 | **ElizaOS** | **215** | AI Agent Ecosystem |
 
@@ -34,9 +34,9 @@
 | Metric | Value | Description |
 | :--- | :--- | :--- |
 | **Total Repositories Scanned** | **80** | Public repositories evaluated |
-| **AI-Tool Assisted Repos** | **59** | Repositories showing Claude Code, Cursor, Copilot, etc. |
+| **AI-Tool Assisted Repos** | **58** | Repositories showing Claude Code, Cursor, Copilot, etc. |
 | **AI Agent Projects** | **71** | Repositories built with agent frameworks / MCP |
-| **Overall AI Adoption Rate** | **73.8%** | Percentage of active repos with AI footprints |
+| **Overall AI Adoption Rate** | **72.5%** | Percentage of active repos with AI footprints |
 
 ### 🛠️ AI Coding Tool Distribution
 
@@ -71,77 +71,77 @@
 
 | Repository | AI Tools | Agent Frameworks | Stars | Language |
 | :--- | :--- | :--- | :---: | :--- |
-| [rea](https://github.com/morluto/rea) | `Claude Code` | Agentic | 510090 | TypeScript |
-| [ECC](https://github.com/affaan-m/ECC) | `Claude Code`, `Cursor`, `GitHub Copilot` | Agentic | 328272 | JavaScript |
-| [hermes-agent](https://github.com/NousResearch/hermes-agent) | `v0 / Bolt / Lovable` | `Model Context Protocol (MCP)` | 276025 | Python |
-| [ponytail](https://github.com/DietrichGebert/ponytail) | `Claude Code`, `Cursor`, `Cline / Roo Code`, `Windsurf (Codeium)`, `GitHub Copilot` | Agentic | 219386 | JavaScript |
-| [n8n](https://github.com/n8n-io/n8n) | `Claude Code` | `Model Context Protocol (MCP)` | 215443 | TypeScript |
-| [orca](https://github.com/stablyai/orca) | `Claude Code`, `v0 / Bolt / Lovable` | Agentic | 211448 | TypeScript |
-| [markitdown](https://github.com/microsoft/markitdown) | — | `AutoGen` | 204291 | Python |
-| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `Claude Code`, `GitHub Copilot` | Agentic | 170413 | Python |
-| [graphify](https://github.com/Graphify-Labs/graphify) | `Claude Code` | `Model Context Protocol (MCP)` | 164726 | Python |
-| [cc-switch](https://github.com/farion1231/cc-switch) | `Claude Code`, `v0 / Bolt / Lovable` | Agentic | 163867 | Rust |
-| [spec-kit](https://github.com/github/spec-kit) | `GitHub Copilot` | — | 156847 | Python |
-| [langchain](https://github.com/langchain-ai/langchain) | — | `LangChain`, `LangGraph` | 151163 | Python |
-| [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | — | — | 145281 | — |
-| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | `Claude Code` | Agentic | 123479 | Python |
-| [Scrapling](https://github.com/D4Vinci/Scrapling) | — | `Model Context Protocol (MCP)` | 110500 | Python |
-| [gemini-cli](https://github.com/google-gemini/gemini-cli) | — | `Model Context Protocol (MCP)` | 110239 | TypeScript |
-| [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | `Claude Code`, `GitHub Copilot` | Agentic | 96192 | TypeScript |
-| [worldmonitor](https://github.com/koala73/worldmonitor) | `Cursor` | `Model Context Protocol (MCP)` | 96159 | TypeScript |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | `Claude Code`, `Cursor`, `Windsurf (Codeium)`, `GitHub Copilot` | Agentic | 90912 | Python |
-| [career-ops](https://github.com/career-ops-hq/career-ops) | `Claude Code`, `GitHub Copilot`, `v0 / Bolt / Lovable` | Agentic | 90515 | JavaScript |
-| [last30days-skill](https://github.com/mvanhorn/last30days-skill) | `Claude Code`, `GitHub Copilot` | `Model Context Protocol (MCP)` | 87411 | Python |
-| [deer-flow](https://github.com/bytedance/deer-flow) | `Claude Code`, `GitHub Copilot`, `v0 / Bolt / Lovable` | `LangChain`, `LangGraph` | 86772 | Python |
-| [ppt-master](https://github.com/hugohe3/ppt-master) | `Claude Code` | Agentic | 86771 | Python |
-| [ruflo](https://github.com/ruvnet/ruflo) | `Claude Code`, `v0 / Bolt / Lovable` | `Model Context Protocol (MCP)` | 85153 | TypeScript |
-| [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | `Claude Code`, `GitHub Copilot` | `AutoGen`, `Model Context Protocol (MCP)`, `Semantic Kernel` | 84057 | Jupyter Notebook |
-| [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | `v0 / Bolt / Lovable` | Agentic | 82005 | Python |
-| [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | `Claude Code`, `GitHub Copilot` | Agentic | 78724 | Python |
-| [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | `Claude Code` | Agentic | 75735 | Dart |
-| [context7](https://github.com/upstash/context7) | `Claude Code` | `Model Context Protocol (MCP)` | 66925 | TypeScript |
-| [TrendRadar](https://github.com/sansan0/TrendRadar) | `v0 / Bolt / Lovable` | `Model Context Protocol (MCP)` | 64770 | TypeScript |
-| [autogen](https://github.com/microsoft/autogen) | `Claude Code`, `GitHub Copilot` | `AutoGen` | 62037 | Python |
-| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | — | `Model Context Protocol (MCP)` | 50359 | C |
-| [langgraph](https://github.com/langchain-ai/langgraph) | `Claude Code` | `LangChain`, `LangGraph` | 46764 | Python |
-| [context-mode](https://github.com/mksglu/context-mode) | `Claude Code` | `Model Context Protocol (MCP)` | 44362 | JavaScript |
-| [chatbox](https://github.com/chatboxai/chatbox) | `Claude Code`, `v0 / Bolt / Lovable` | `Model Context Protocol (MCP)` | 42858 | TypeScript |
-| [CopilotKit](https://github.com/CopilotKit/CopilotKit) | `Claude Code`, `Cursor`, `v0 / Bolt / Lovable` | `LangChain`, `LangGraph` | 39403 | TypeScript |
-| [9router](https://github.com/decolua/9router) | `Claude Code` | Agentic | 33660 | JavaScript |
-| [deepagents](https://github.com/langchain-ai/deepagents) | — | `LangGraph` | 32235 | Python |
-| [GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents) | `Claude Code` | `LangChain`, `LangGraph` | 25389 | Jupyter Notebook |
-| [Decepticon](https://github.com/BitterSecurity/Decepticon) | `Claude Code` | `LangGraph` | 23664 | Python |
-| [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | `Claude Code` | Agentic | 22937 | Shell |
-| [agents-towards-production](https://github.com/NirDiamant/agents-towards-production) | `Claude Code` | `LangGraph` | 22177 | Jupyter Notebook |
-| [eliza](https://github.com/elizaOS/eliza) | `Cursor` | `ElizaOS` | 20009 | TypeScript |
+| [rea](https://github.com/morluto/rea) | `Claude Code` | Agentic | 510958 | TypeScript |
+| [ECC](https://github.com/affaan-m/ECC) | `Claude Code`, `Cursor`, `GitHub Copilot` | Agentic | 329062 | JavaScript |
+| [hermes-agent](https://github.com/NousResearch/hermes-agent) | `v0 / Bolt / Lovable` | `Model Context Protocol (MCP)` | 276276 | Python |
+| [ponytail](https://github.com/DietrichGebert/ponytail) | `Claude Code`, `Cursor`, `Cline / Roo Code`, `Windsurf (Codeium)`, `GitHub Copilot` | Agentic | 219789 | JavaScript |
+| [n8n](https://github.com/n8n-io/n8n) | `Claude Code` | `Model Context Protocol (MCP)` | 215565 | TypeScript |
+| [orca](https://github.com/stablyai/orca) | `Claude Code`, `v0 / Bolt / Lovable` | Agentic | 213724 | TypeScript |
+| [markitdown](https://github.com/microsoft/markitdown) | — | `AutoGen` | 204465 | Python |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `Claude Code`, `GitHub Copilot` | Agentic | 171965 | Python |
+| [graphify](https://github.com/Graphify-Labs/graphify) | `Claude Code` | `Model Context Protocol (MCP)` | 165007 | Python |
+| [cc-switch](https://github.com/farion1231/cc-switch) | `Claude Code`, `v0 / Bolt / Lovable` | Agentic | 164098 | Rust |
+| [spec-kit](https://github.com/github/spec-kit) | `GitHub Copilot` | — | 156984 | Python |
+| [langchain](https://github.com/langchain-ai/langchain) | — | `LangChain`, `LangGraph` | 151191 | Python |
+| [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | — | — | 145285 | — |
+| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | `Claude Code` | Agentic | 123681 | Python |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) | — | `Model Context Protocol (MCP)` | 110586 | Python |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli) | — | `Model Context Protocol (MCP)` | 110269 | TypeScript |
+| [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | `Claude Code`, `GitHub Copilot` | Agentic | 96488 | TypeScript |
+| [worldmonitor](https://github.com/koala73/worldmonitor) | — | `Model Context Protocol (MCP)` | 96204 | TypeScript |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | `Claude Code`, `Cursor`, `Windsurf (Codeium)`, `GitHub Copilot` | Agentic | 91090 | Python |
+| [career-ops](https://github.com/career-ops-hq/career-ops) | `Claude Code`, `GitHub Copilot`, `v0 / Bolt / Lovable` | Agentic | 90675 | JavaScript |
+| [last30days-skill](https://github.com/mvanhorn/last30days-skill) | `Claude Code`, `GitHub Copilot` | `Model Context Protocol (MCP)` | 87657 | Python |
+| [ppt-master](https://github.com/hugohe3/ppt-master) | `Claude Code` | Agentic | 86918 | Python |
+| [deer-flow](https://github.com/bytedance/deer-flow) | `Claude Code`, `GitHub Copilot`, `v0 / Bolt / Lovable` | `LangChain`, `LangGraph` | 86792 | Python |
+| [ruflo](https://github.com/ruvnet/ruflo) | `Claude Code`, `v0 / Bolt / Lovable` | `Model Context Protocol (MCP)` | 85259 | TypeScript |
+| [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | `Claude Code`, `GitHub Copilot` | `AutoGen`, `Model Context Protocol (MCP)`, `Semantic Kernel` | 84120 | Jupyter Notebook |
+| [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | `v0 / Bolt / Lovable` | Agentic | 82045 | Python |
+| [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | `Claude Code`, `GitHub Copilot` | Agentic | 78753 | Python |
+| [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | `Claude Code` | Agentic | 78103 | Dart |
+| [context7](https://github.com/upstash/context7) | `Claude Code` | `Model Context Protocol (MCP)` | 66968 | TypeScript |
+| [TrendRadar](https://github.com/sansan0/TrendRadar) | `v0 / Bolt / Lovable` | `Model Context Protocol (MCP)` | 64799 | TypeScript |
+| [autogen](https://github.com/microsoft/autogen) | `Claude Code`, `GitHub Copilot` | `AutoGen` | 62038 | Python |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | — | `Model Context Protocol (MCP)` | 50380 | C |
+| [langgraph](https://github.com/langchain-ai/langgraph) | `Claude Code` | `LangChain`, `LangGraph` | 46811 | Python |
+| [context-mode](https://github.com/mksglu/context-mode) | `Claude Code` | `Model Context Protocol (MCP)` | 44517 | JavaScript |
+| [chatbox](https://github.com/chatboxai/chatbox) | `Claude Code`, `v0 / Bolt / Lovable` | `Model Context Protocol (MCP)` | 42861 | TypeScript |
+| [CopilotKit](https://github.com/CopilotKit/CopilotKit) | `Claude Code`, `Cursor`, `v0 / Bolt / Lovable` | `LangChain`, `LangGraph` | 39408 | TypeScript |
+| [9router](https://github.com/decolua/9router) | `Claude Code` | Agentic | 33682 | JavaScript |
+| [deepagents](https://github.com/langchain-ai/deepagents) | — | `LangGraph` | 32251 | Python |
+| [GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents) | `Claude Code` | `LangChain`, `LangGraph` | 25393 | Jupyter Notebook |
+| [Decepticon](https://github.com/BitterSecurity/Decepticon) | `Cursor` | `LangGraph` | 24022 | Python |
+| [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | `Claude Code` | Agentic | 22952 | Shell |
+| [agents-towards-production](https://github.com/NirDiamant/agents-towards-production) | `Claude Code` | `LangGraph` | 22181 | Jupyter Notebook |
+| [eliza](https://github.com/elizaOS/eliza) | `Cursor` | `ElizaOS` | 20011 | TypeScript |
 | [ai-pdf-chatbot-langchain](https://github.com/mayooear/ai-pdf-chatbot-langchain) | `v0 / Bolt / Lovable` | `LangChain`, `LangGraph` | 16557 | TypeScript |
-| [AgentGuide](https://github.com/adongwanai/AgentGuide) | — | `CrewAI`, `LangGraph` | 13038 | MDX |
-| [magentic-ui](https://github.com/microsoft/magentic-ui) | `v0 / Bolt / Lovable` | `AutoGen` | 10143 | Python |
-| [crewAI-examples](https://github.com/crewAIInc/crewAI-examples) | — | `CrewAI`, `LangChain`, `LangGraph` | 6171 | Jupyter Notebook |
-| [agentops](https://github.com/AgentOps-AI/agentops) | `Devin`, `Cursor`, `v0 / Bolt / Lovable` | `AutoGen`, `CrewAI` | 6042 | Python |
-| [costrict](https://github.com/zgsm-ai/costrict) | `Cline / Roo Code`, `v0 / Bolt / Lovable` | Agentic | 4472 | TypeScript |
-| [Agent2API](https://github.com/aimod-cc/Agent2API) | `Claude Code` | — | 4120 | Rust |
+| [AgentGuide](https://github.com/adongwanai/AgentGuide) | — | `CrewAI`, `LangGraph` | 13054 | MDX |
+| [magentic-ui](https://github.com/microsoft/magentic-ui) | `v0 / Bolt / Lovable` | `AutoGen` | 10144 | Python |
+| [crewAI-examples](https://github.com/crewAIInc/crewAI-examples) | — | `CrewAI`, `LangChain`, `LangGraph` | 6170 | Jupyter Notebook |
+| [agentops](https://github.com/AgentOps-AI/agentops) | `Devin`, `Cursor`, `v0 / Bolt / Lovable` | `AutoGen`, `CrewAI` | 6041 | Python |
+| [costrict](https://github.com/zgsm-ai/costrict) | `Cline / Roo Code`, `v0 / Bolt / Lovable` | Agentic | 4471 | TypeScript |
+| [Agent2API](https://github.com/aimod-cc/Agent2API) | `Claude Code` | — | 4141 | Rust |
 | [atmosphere](https://github.com/Atmosphere/atmosphere) | `Claude Code` | `CrewAI` | 3846 | Java |
-| [awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc) | `Cursor` | — | 3586 | Python |
-| [agent-rules-books](https://github.com/ciembor/agent-rules-books) | — | Agentic | 3566 | — |
-| [WindsurfAPI](https://github.com/dwgx/WindsurfAPI) | — | — | 3160 | JavaScript |
-| [ruler](https://github.com/intellectronica/ruler) | `GitHub Copilot` | Agentic | 3028 | TypeScript |
-| [jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | `Claude Code` | `Model Context Protocol (MCP)` | 2924 | Python |
-| [AIWriteX](https://github.com/iniwap/AIWriteX) | — | `CrewAI` | 2483 | Python |
-| [meridian](https://github.com/rynfar/meridian) | `Claude Code` | Agentic | 2241 | TypeScript |
-| [mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | `Claude Code` | `AutoGen`, `CrewAI`, `LangGraph`, `Model Context Protocol (MCP)` | 2235 | Python |
+| [awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc) | `Claude Code`, `Cursor` | — | 3586 | Python |
+| [agent-rules-books](https://github.com/ciembor/agent-rules-books) | — | Agentic | 3572 | — |
+| [WindsurfAPI](https://github.com/dwgx/WindsurfAPI) | — | — | 3159 | JavaScript |
+| [ruler](https://github.com/intellectronica/ruler) | `GitHub Copilot` | Agentic | 3029 | TypeScript |
+| [jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) | `Claude Code` | `Model Context Protocol (MCP)` | 2926 | Python |
+| [AIWriteX](https://github.com/iniwap/AIWriteX) | — | `CrewAI` | 2487 | Python |
+| [meridian](https://github.com/rynfar/meridian) | `Claude Code` | Agentic | 2242 | TypeScript |
+| [mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | `Claude Code` | `AutoGen`, `CrewAI`, `LangGraph`, `Model Context Protocol (MCP)` | 2238 | Python |
 | [DevDocs](https://github.com/cyberagiinc/DevDocs) | `Cline / Roo Code`, `v0 / Bolt / Lovable` | Agentic | 2113 | TypeScript |
-| [full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template) | `Claude Code`, `v0 / Bolt / Lovable` | `CrewAI`, `LangGraph` | 2046 | Python |
+| [full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template) | `Claude Code`, `v0 / Bolt / Lovable` | `CrewAI`, `LangGraph` | 2048 | Python |
 | [cursor-rules](https://github.com/flyeric0212/cursor-rules) | — | — | 1884 | — |
-| [pandaprobe](https://github.com/chirpz-ai/pandaprobe) | `Claude Code`, `v0 / Bolt / Lovable` | `CrewAI`, `LangGraph` | 1837 | Python |
+| [pandaprobe](https://github.com/chirpz-ai/pandaprobe) | `Claude Code`, `v0 / Bolt / Lovable` | `CrewAI`, `LangGraph` | 1861 | Python |
 | [awesome-multi-agent-papers](https://github.com/kyegomez/awesome-multi-agent-papers) | `Claude Code` | `AutoGen`, `CrewAI`, `LangGraph` | 1740 | TeX |
 | [AutoGroq](https://github.com/jgravelle/AutoGroq) | — | `AutoGen`, `CrewAI`, `LangChain` | 1508 | Python |
-| [agent-deck](https://github.com/asheshgoplani/agent-deck) | `Claude Code` | Agentic | 1454 | Go |
-| [gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste) | — | Agentic | 1193 | JavaScript |
-| [Multi-Agent-CAD](https://github.com/Pan-Chera/Multi-Agent-CAD) | — | `LangGraph` | 1124 | Python |
+| [agent-deck](https://github.com/asheshgoplani/agent-deck) | `Claude Code` | Agentic | 1457 | Go |
+| [gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste) | — | Agentic | 1195 | JavaScript |
+| [Multi-Agent-CAD](https://github.com/Pan-Chera/Multi-Agent-CAD) | — | `LangGraph` | 1127 | Python |
 | [aidermacs](https://github.com/MatthewZMD/aidermacs) | — | — | 937 | Emacs Lisp |
 | [Pane](https://github.com/greenfield-inc/Pane) | `Claude Code`, `v0 / Bolt / Lovable` | Agentic | 755 | TypeScript |
-| [unprompted](https://github.com/mocasus/unprompted) | `Claude Code`, `Cline / Roo Code`, `Windsurf (Codeium)` | `Model Context Protocol (MCP)` | 746 | JavaScript |
+| [unprompted](https://github.com/mocasus/unprompted) | `Claude Code`, `Cline / Roo Code`, `Windsurf (Codeium)` | `Model Context Protocol (MCP)` | 748 | JavaScript |
 | [awesome-devtools](https://github.com/devtoolsd/awesome-devtools) | — | — | 699 | — |
 | [aider.el](https://github.com/tninja/aider.el) | `GitHub Copilot` | — | 687 | Emacs Lisp |
 | [milady](https://github.com/milady-ai/milady) | `Claude Code`, `Windsurf (Codeium)`, `GitHub Copilot`, `v0 / Bolt / Lovable` | `ElizaOS` | 353 | TypeScript |
